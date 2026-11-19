@@ -1,0 +1,93 @@
+[
+  {
+    "id": "DMS-001",
+    "title": "PuntoStock — Inventory Management",
+    "category": "Personal project",
+    "status": "In development",
+    "year": "2026",
+    "description": "Web tool for inventory, purchasing, supplier and pricing management.",
+    "context": "Personal prototype for retailers.",
+    "problem": "Centralizing prices, purchases and suppliers.",
+    "participation": "End-to-end design and development.",
+    "result": "Functional dashboard, catalog, purchase entry, supplier and report interface.",
+    "stack": ["HTML", "CSS", "JavaScript", "GitHub Pages"],
+    "url": "https://sp1kerman.github.io/PuntoStock/",
+    "limitations": "Demo data only; no authentication or synchronization.",
+    "gallery": [
+      {"src": "../assets/images/projects/puntostock/dashboard.jpg", "alt": "PuntoStock dashboard", "caption": "Dashboard — demo data"},
+      {"src": "../assets/images/projects/puntostock/products.jpg", "alt": "PuntoStock product catalog", "caption": "Product catalog"},
+      {"src": "../assets/images/projects/puntostock/purchase.jpg", "alt": "PuntoStock purchase entry", "caption": "Purchase entry"},
+      {"src": "../assets/images/projects/puntostock/suppliers.jpg", "alt": "PuntoStock supplier management", "caption": "Suppliers"},
+      {"src": "../assets/images/projects/puntostock/reports.jpg", "alt": "PuntoStock reports", "caption": "Reports"}
+    ]
+  },
+  {
+    "id": "DMS-002",
+    "title": "Industrial CAD & Technical Restoration",
+    "category": "Professional experience",
+    "status": "Professional experience",
+    "year": "2024–2026",
+    "description": "Component design, modeling, technical documentation and industrial drawing restoration.",
+    "context": "Professional experience.",
+    "problem": "Turning industrial designs into verifiable and useful technical documentation.",
+    "participation": "Modeling, drawings, nesting and technical restoration.",
+    "result": "Public samples with anonymized geometry and no internal data.",
+    "stack": ["SolidWorks", "CNC", "CAD", "Technical documentation"],
+    "url": null,
+    "limitations": "Only previously anonymized images and PDF files are shown.",
+    "gallery": [
+      {"src": "../assets/images/projects/cad-industrial/rvm-conjunto-1-public.png", "alt": "Restored modular vibratory screed drawings", "caption": "Restoration — upper, front and rear views"},
+      {"src": "../assets/images/projects/cad-industrial/rvm-conjunto-3-public.png", "alt": "Restored overall assembly", "caption": "Restoration — overall assembly"},
+      {"src": "../assets/images/projects/cad-industrial/90-bolsillos-36-escuadras-public.png", "alt": "Anonymized technical geometry", "caption": "Technical geometry — anonymized sample"},
+      {"src": "../assets/images/projects/cad-industrial/90-bolsillos-36-escuadras-public.pdf", "alt": "Anonymized technical PDF", "caption": "Technical drawing — public PDF", "pdf": true}
+    ]
+  },
+  {
+    "id": "DMS-003",
+    "title": "Python Automation",
+    "category": "Professional experience",
+    "status": "Professional experience",
+    "year": "2024–2026",
+    "description": "Web navigation and document collection automation using Python.",
+    "context": "Professional experience.",
+    "problem": "Reducing repetitive manual searches.",
+    "participation": "Developed link traversal, controlled downloads and extraction.",
+    "result": "Functional script; real data is not published.",
+    "stack": ["Python", "requests", "BeautifulSoup", "pandas"],
+    "url": null,
+    "limitations": "Public demonstration pending with fictitious data.",
+    "gallery": []
+  },
+  {
+    "id": "DMS-004",
+    "title": "Data & Production Management",
+    "category": "Professional experience",
+    "status": "Professional experience",
+    "year": "2024–2026",
+    "description": "Stock management and query improvement using SQL and spreadsheets.",
+    "context": "Professional experience.",
+    "problem": "Searching and updating information caused delays and errors.",
+    "participation": "Recorded and queried materials, waste and working times.",
+    "result": "Approximately 40% fewer search errors.",
+    "stack": ["SQL", "Google Sheets", "Excel", "KPIs"],
+    "url": null,
+    "limitations": "Internal databases and spreadsheets are not published.",
+    "gallery": []
+  },
+  {
+    "id": "DMS-005",
+    "title": "Spreadsheets & Management Systems",
+    "category": "Personal project",
+    "status": "In development",
+    "year": "2026",
+    "description": "Personal tools for sales, finance, expenses, stock and apparel management.",
+    "context": "Personal developments.",
+    "problem": "Organizing operations without isolated records.",
+    "participation": "Designed structures, formulas and tracking models.",
+    "result": "Personal models presented without source-file downloads.",
+    "stack": ["Excel", "Formulas", "Tables", "Data"],
+    "url": null,
+    "limitations": "No XLSX files or commercial data are included.",
+    "gallery": []
+  }
+]

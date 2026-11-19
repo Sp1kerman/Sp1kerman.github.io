@@ -1,0 +1,33 @@
+PORTFOLIO PUBLIC — INVENTARIO DE PUBLICACIÓN
+
+INCLUIDOS
+- index.html: redirección a la versión española.
+- es/index.html y en/index.html: páginas bilingües.
+- assets/css/styles.css: estilos visuales.
+- assets/js/main.js: navegación, fichas y galería.
+- assets/images/engineering-grid.svg: gráfico técnico propio del portfolio.
+- assets/images/projects/puntostock/*.jpg: capturas de demostración propia.
+- assets/images/projects/cad-industrial/rvm-conjunto-1-public.png: muestra anonimizada de vistas técnicas restauradas.
+- assets/images/projects/cad-industrial/rvm-conjunto-3-public.png: muestra anonimizada de conjunto restaurado.
+- assets/images/projects/cad-industrial/90-bolsillos-36-escuadras-public.png: geometría anonimizada previamente revisada.
+- assets/images/projects/cad-industrial/90-bolsillos-36-escuadras-public.pdf: versión pública rasterizada sin texto ni metadatos.
+- data/projects-es.json y data/projects-en.json: datos sanitizados de los proyectos públicos.
+- README.md: descripción técnica del proyecto.
+- .gitignore y _config.yml: protección y configuración de publicación.
+
+EXCLUIDOS
+- Todos los archivos .dxf, .dwg, .nc, .ncx y .ncex.
+- Todos los archivos .xlsx, .xls y otras bases o planillas.
+- assets/documents/: CV, PDF profesionales, archivos fuente y documentos internos.
+- assets/images/projects/abrams-cone/: planos retirados del portfolio.
+- Galería original de CAD Industrial: planos no aprobados y archivos internos.
+- Galerías Outland: no se incluyeron PDF o imágenes sin una versión pública anonimizada revisada.
+- Archivos originales fuera de portfolio-public.
+
+VALIDACIONES
+- No se incluyen credenciales ni enlaces a archivos internos.
+- No se incluyen enlaces o referencias a XLSX, DXF, DWG, NCEX, NC o archivos CAD.
+- La copia pública usa únicamente recursos seleccionados.
+- Los JSON fueron preparados sin descargas de archivos fuente.
+- Los originales del workspace no fueron movidos, modificados ni eliminados.
+- No se inicializó Git ni se configuró ningún remoto.

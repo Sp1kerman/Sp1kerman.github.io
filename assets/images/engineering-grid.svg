@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" fill="none">
+<defs>
+ <pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#59616B" stroke-opacity=".32" stroke-width="1"/></pattern>
+ <pattern id="g2" width="140" height="140" patternUnits="userSpaceOnUse"><path d="M140 0H0V140" stroke="#7B8794" stroke-opacity=".24" stroke-width="1.2"/></pattern>
+ <linearGradient id="fade" x1="90" y1="70" x2="620" y2="650" gradientUnits="userSpaceOnUse"><stop stop-color="#F28C28" stop-opacity=".22"/><stop offset="1" stop-color="#F28C28" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="720" height="720" rx="18" fill="#20252B"/>
+<rect width="720" height="720" rx="18" fill="url(#g)"/><rect width="720" height="720" rx="18" fill="url(#g2)"/>
+<circle cx="360" cy="350" r="226" stroke="#87919D" stroke-opacity=".45" stroke-dasharray="5 8"/>
+<circle cx="360" cy="350" r="182" stroke="#F28C28" stroke-opacity=".65" stroke-width="1.5"/>
+<path d="M360 116V584M126 350H594M194 184L526 516M526 184L194 516" stroke="#89939E" stroke-opacity=".5" stroke-width="1"/>
+<path d="M360 168L490 243V393L360 468L230 393V243L360 168Z" stroke="#F28C28" stroke-width="2.2"/>
+<path d="M360 168V318L490 393M360 318L230 393M360 318L360 468" stroke="#F28C28" stroke-opacity=".85" stroke-width="1.6"/>
+<path d="M230 243L360 318L490 243" stroke="#F28C28" stroke-opacity=".75" stroke-width="1.6"/>
+<path d="M360 116L372 128M360 116L348 128M594 350L582 338M594 350L582 362" stroke="#F28C28" stroke-width="2"/>
+<rect x="70" y="70" width="580" height="580" rx="8" stroke="#7C8792" stroke-opacity=".45"/>
+<path d="M70 94H110M70 70V110M650 94H610M650 70V110M70 626H110M70 650V610M650 626H610M650 650V610" stroke="#F28C28" stroke-width="2"/>
+<text x="88" y="116" fill="#AEB4BC" font-family="monospace" font-size="12">DMS / ENGINEERING GRID</text>
+<text x="88" y="632" fill="#AEB4BC" font-family="monospace" font-size="11">FIG. 01 — CONCEPTUAL GEOMETRY</text>
+<rect width="720" height="720" rx="18" fill="url(#fade)"/>
+</svg>

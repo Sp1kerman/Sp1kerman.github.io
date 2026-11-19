@@ -1,0 +1,93 @@
+[
+  {
+    "id": "DMS-001",
+    "title": "PuntoStock — Sistema de gestión",
+    "category": "Proyecto personal",
+    "status": "En desarrollo",
+    "year": "2026",
+    "description": "Herramienta web para simplificar la gestión de inventario, compras, proveedores y precios en comercios.",
+    "context": "Prototipo personal dirigido a supermercados y comercios minoristas.",
+    "problem": "Centralizar precios, compras y proveedores sin depender de registros aislados.",
+    "participation": "Diseño y desarrollo integral del prototipo.",
+    "result": "Interfaz funcional con dashboard, catálogo, carga de compras, proveedores e informes.",
+    "stack": ["HTML", "CSS", "JavaScript", "GitHub Pages"],
+    "url": "https://sp1kerman.github.io/PuntoStock/",
+    "limitations": "Datos locales de demostración; sin autenticación ni sincronización.",
+    "gallery": [
+      {"src": "../assets/images/projects/puntostock/dashboard.jpg", "alt": "Dashboard principal de PuntoStock", "caption": "Dashboard — datos de demostración"},
+      {"src": "../assets/images/projects/puntostock/products.jpg", "alt": "Listado de productos de PuntoStock", "caption": "Catálogo de productos"},
+      {"src": "../assets/images/projects/puntostock/purchase.jpg", "alt": "Carga de compras de PuntoStock", "caption": "Carga de compras"},
+      {"src": "../assets/images/projects/puntostock/suppliers.jpg", "alt": "Gestión de proveedores de PuntoStock", "caption": "Proveedores"},
+      {"src": "../assets/images/projects/puntostock/reports.jpg", "alt": "Informes de PuntoStock", "caption": "Informes"}
+    ]
+  },
+  {
+    "id": "DMS-002",
+    "title": "CAD Industrial y restauración técnica",
+    "category": "Experiencia profesional",
+    "status": "Experiencia profesional",
+    "year": "2024–2026",
+    "description": "Diseño de componentes, modelado, documentación técnica y restauración de planos industriales.",
+    "context": "Experiencia profesional y técnica.",
+    "problem": "Necesidad de convertir diseños industriales en documentación verificable y geométrica.",
+    "participation": "Modelado, planos, despieces, nesting y restauración técnica.",
+    "result": "Muestra pública de geometría técnica anonimizada y versiones visuales sin datos internos.",
+    "stack": ["SolidWorks", "CNC", "CAD", "Documentación técnica"],
+    "url": null,
+    "limitations": "Solo se presentan imágenes y PDF previamente anonimizados.",
+    "gallery": [
+      {"src": "../assets/images/projects/cad-industrial/rvm-conjunto-1-public.png", "alt": "Planos restaurados de una regla modular vibratoria", "caption": "Restauración — vistas superior, frontal y trasera"},
+      {"src": "../assets/images/projects/cad-industrial/rvm-conjunto-3-public.png", "alt": "Conjunto general restaurado de una regla modular vibratoria", "caption": "Restauración — conjunto general"},
+      {"src": "../assets/images/projects/cad-industrial/90-bolsillos-36-escuadras-public.png", "alt": "Geometría técnica anonimizada", "caption": "Geometría técnica — muestra anonimizada"},
+      {"src": "../assets/images/projects/cad-industrial/90-bolsillos-36-escuadras-public.pdf", "alt": "Plano técnico anonimizado en PDF", "caption": "Plano técnico — PDF público", "pdf": true}
+    ]
+  },
+  {
+    "id": "DMS-003",
+    "title": "Automatización Python",
+    "category": "Experiencia profesional",
+    "status": "Experiencia profesional",
+    "year": "2024–2026",
+    "description": "Automatización de navegación web y recopilación de documentos mediante Python.",
+    "context": "Experiencia profesional.",
+    "problem": "Reducir búsquedas manuales repetitivas al recopilar información.",
+    "participation": "Desarrollo de recorrido de enlaces, descarga controlada y extracción.",
+    "result": "Script funcional; los datos reales no se publican.",
+    "stack": ["Python", "requests", "BeautifulSoup", "pandas"],
+    "url": null,
+    "limitations": "Demostración pública pendiente con datos ficticios.",
+    "gallery": []
+  },
+  {
+    "id": "DMS-004",
+    "title": "Gestión de datos y producción",
+    "category": "Experiencia profesional",
+    "status": "Experiencia profesional",
+    "year": "2024–2026",
+    "description": "Gestión de stock y mejora de consultas mediante SQL y hojas de cálculo.",
+    "context": "Experiencia profesional.",
+    "problem": "La búsqueda y actualización de información generaban demoras y errores.",
+    "participation": "Registro, consulta y seguimiento de materiales, desperdicios y tiempos.",
+    "result": "Reducción aproximada del 40% en errores de búsqueda.",
+    "stack": ["SQL", "Google Sheets", "Excel", "KPIs"],
+    "url": null,
+    "limitations": "No se publican bases ni planillas internas.",
+    "gallery": []
+  },
+  {
+    "id": "DMS-005",
+    "title": "Planillas y sistemas de gestión",
+    "category": "Proyecto personal",
+    "status": "En desarrollo",
+    "year": "2026",
+    "description": "Conjunto personal de herramientas para ventas, finanzas, gastos, stock e indumentaria.",
+    "context": "Desarrollos personales.",
+    "problem": "Organizar operaciones y movimientos sin depender de registros aislados.",
+    "participation": "Diseño de estructuras, fórmulas y modelos de seguimiento.",
+    "result": "Modelos propios presentados sin descargar archivos fuente.",
+    "stack": ["Excel", "Fórmulas", "Tablas", "Datos"],
+    "url": null,
+    "limitations": "No se incluyen XLSX ni datos comerciales.",
+    "gallery": []
+  }
+]
