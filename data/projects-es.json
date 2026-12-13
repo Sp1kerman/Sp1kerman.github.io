@@ -1,39 +1,38 @@
 [
   {
     "id": "DMS-001",
-    "label": "Diseño CAD & Manufactura | SolidWorks",
+    "label": "Diseño Mecánico",
     "buttonLabel": "Ver proyecto completo / Galería",
-    "title": "Rediseño Integral y Reconstrucción CAD — Mesa Vibratoria para Hormigón",
+    "title": "Rediseño Integral y Reconstrucción CAD: Mesa Vibratoria para Hormigón",
     "category": "CAD & Manufactura",
     "description": "Relevamiento dimensional en planta, modelado 3D paramétrico en SolidWorks y rediseño completo de planos de fabricación, vistas explosionadas y listas de materiales (BOM) para maquinaria de premoldeado de hormigón.",
     "details": [
-      {"heading": "Desafío y Alcance", "text": "Reconstrucción dimensional completa a partir de equipo existente y estandarización de documentación técnica para fabricación en serie."},
-      {"heading": "Estructura y Suspensión", "text": "Modelado de bastidor inferior, caballetes estructurales de apoyo, paquetes de elásticos/ballestas curvadas de 3 hojas y tablero superior reticulado con nervios de refuerzo."},
-      {"heading": "Unidad Vibradora (Mecanismo Excéntrico)", "text": "Desarrollo integral del conjunto mecánico compuesto por eje mecanizado con chavetero, camisa excéntrica, carcasa con ventana de registro, tapas abulonadas y polea, incluyendo plano de despiece explosionado y BOM numerado (16 componentes)."},
-      {"heading": "Resultado", "text": "Documentación de ingeniería lista para corte láser, mecanizado y armado en planta sin retrabajos."}
+      {"heading": "Estructura y Suspensión", "text": "Reconstrucción dimensional completa a partir de equipo existente del bastidor inferior, caballetes estructurales de apoyo, paquetes de elásticos/ballestas curvadas de 3 hojas y tablero superior reticulado con nervios de refuerzo."},
+      {"heading": "Unidad Vibradora", "text": "Desarrollo integral de la unidad vibradora compuesta por eje excéntrico mecanizado con chavetero, camisa excéntrica, carcasa con ventana de registro, tapas abulonadas y polea, incluyendo plano de despiece explosionado y BOM numerado de 16 componentes."},
+      {"heading": "Resultado", "text": "Documentación técnica estandarizada lista para corte láser, mecanizado y armado en planta sin retrabajos."}
     ],
-    "stack": ["SolidWorks"],
+    "stack": ["SolidWorks", "BOM", "Ingeniería Inversa"],
     "url": null,
     "gallery": [
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-01-vista-general.jpg", "alt": "Vista general de la mesa vibratoria amarilla en planta", "caption": "3. Fabricación y montaje real — mesa vibratoria en planta"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-02-croquis-ballesta.jpg", "alt": "Croquis dimensional de una ballesta en SolidWorks", "caption": "2. Estructura y suspensión — croquis dimensional de ballesta"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-03-modelo-ballesta.jpg", "alt": "Modelo tridimensional de una ballesta curvada", "caption": "2. Estructura y suspensión — modelo 3D de ballesta"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-04-perfil-ballesta.jpg", "alt": "Perfil de ballesta desarrollado en CAD", "caption": "2. Estructura y suspensión — perfil de ballesta"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-05-ejes-mecanizados.jpg", "alt": "Ejes mecanizados dispuestos en un banco de taller", "caption": "3. Fabricación y montaje real — ejes mecanizados en taller"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-06-eje-camisa-excentrica.jpg", "alt": "Modelo CAD de eje mecanizado con camisa excéntrica", "caption": "1. Unidad vibradora — modelo CAD de eje y camisa excéntrica"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-07-explosion-mecanismo.jpg", "alt": "Vista explosionada de carcasa, eje, camisa excéntrica y polea", "caption": "1. Vista explosionada y mecanismo excéntrico"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-08-vistas-estructura.jpg", "alt": "Vistas ortogonales e isométrica de la estructura", "caption": "2. Modelado 3D — vistas de estructura"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-09-componentes-cad.jpg", "alt": "Componentes modelados para el conjunto de la mesa", "caption": "2. Modelado CAD — componentes de estructura"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-10-ballestas-montadas.jpg", "alt": "Ballestas y soportes instalados en la mesa vibratoria", "caption": "3. Suspensión — ballestas montadas en planta"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-11-vibrador-instalado.jpg", "alt": "Unidad vibradora montada debajo del tablero", "caption": "3. Unidad vibradora — conjunto instalado bajo el tablero"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-12-estructura-elasticos.jpg", "alt": "Modelo CAD de estructura inferior, caballetes y paquetes de ballestas", "caption": "2. Modelado 3D — estructura y paquetes de elásticos"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-13-conjunto-tecnico.jpg", "alt": "Vista técnica del conjunto reticulado y sus apoyos", "caption": "1. Despiece — conjunto y componentes numerados"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-14-detalle-estructura.jpg", "alt": "Detalle CAD de bastidor y apoyos de suspensión", "caption": "2. Modelado CAD — detalle de estructura y apoyos"}
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-01-vista-general.jpg", "alt": "Vista general de la mesa vibratoria amarilla en planta", "caption": "Vista general — mesa vibratoria reconstruida y montada en planta."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-07-explosion-mecanismo.jpg", "alt": "Vista explosionada de carcasa, eje, camisa excéntrica y polea", "caption": "Mecanismo excéntrico — despiece de carcasa, eje, camisa, tapas y polea."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-06-eje-camisa-excentrica.jpg", "alt": "Modelo CAD de eje mecanizado con camisa excéntrica", "caption": "Unidad vibradora — modelo CAD del eje mecanizado y la camisa excéntrica."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-13-conjunto-tecnico.jpg", "alt": "Vista técnica del conjunto reticulado y sus apoyos", "caption": "Documentación técnica — conjunto estructural y componentes numerados."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-02-croquis-ballesta.jpg", "alt": "Croquis dimensional de una ballesta en SolidWorks", "caption": "Estructura y suspensión — croquis dimensional de una ballesta."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-03-modelo-ballesta.jpg", "alt": "Modelo tridimensional de una ballesta curvada", "caption": "Estructura y suspensión — modelo 3D de ballesta curvada."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-04-perfil-ballesta.jpg", "alt": "Perfil de ballesta desarrollado en CAD", "caption": "Estructura y suspensión — perfil de ballesta desarrollado en CAD."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-08-vistas-estructura.jpg", "alt": "Vistas ortogonales e isométrica de la estructura", "caption": "Estructura — vistas ortogonales e isométrica del conjunto."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-09-componentes-cad.jpg", "alt": "Componentes modelados para el conjunto de la mesa", "caption": "Estructura — componentes modelados para el conjunto de la mesa."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-12-estructura-elasticos.jpg", "alt": "Modelo CAD de estructura inferior, caballetes y paquetes de ballestas", "caption": "Estructura y suspensión — bastidor inferior, caballetes y paquetes de ballestas."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-14-detalle-estructura.jpg", "alt": "Detalle CAD de bastidor y apoyos de suspensión", "caption": "Estructura — detalle de bastidor y apoyos de suspensión."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-05-ejes-mecanizados.jpg", "alt": "Ejes mecanizados dispuestos en un banco de taller", "caption": "Fabricación y montaje — ejes mecanizados en taller."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-10-ballestas-montadas.jpg", "alt": "Ballestas y soportes instalados en la mesa vibratoria", "caption": "Fabricación y montaje — ballestas y soportes instalados."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-11-vibrador-instalado.jpg", "alt": "Unidad vibradora montada debajo del tablero", "caption": "Fabricación y montaje — unidad vibradora instalada bajo el tablero."}
     ]
   },
   {
     "id": "DMS-002",
-    "label": "Diseño CAD & CNC | SolidWorks & CypCut",
+    "label": "Herramental CNC",
     "buttonLabel": "Ver proyecto completo / Galería",
     "title": "Matriz Maestra de Armado y Soldadura (Multi-diámetro 600–1200 mm)",
     "category": "CAD & Manufactura",
@@ -41,9 +40,9 @@
     "year": "2024–2026",
     "description": "Diseño de dispositivo plantilla (jig) multi-diámetro con grabado y corte láser CNC para estandarizar el posicionamiento y soldadura de estructuras de máquinas fabricadoras de caños en planta.",
     "details": [
-      {"heading": "Objetivo", "text": "Eliminar mediciones manuales repetitivas con cinta y escuadra en el taller, reduciendo tiempos de armado y evitando errores de alineación."},
-      {"heading": "Desarrollo Técnico", "text": "Modelado 2D paramétrico en SolidWorks integrando cuatro medidas estándar (600, 800, 1000 y 1200 mm) en una única matriz de referencia, configuración de capas de grabado y corte en controlador láser CNC (CypCut) y nesting sobre chapa entera."},
-      {"heading": "Impacto en Producción", "text": "Reducción drástica de tiempos de setup para los operarios, repetibilidad dimensional exacta (criterio Poka-Yoke) y cero retrabajos en el punteado inicial."}
+      {"heading": "Diseño Paramétrico", "text": "Croquis paramétrico completamente definido en SolidWorks integrando cuatro diámetros concéntricos estándar (600, 800, 1000 y 1200 mm) en una única matriz de referencia."},
+      {"heading": "Configuración CNC", "text": "Configuración de capas en controlador láser CNC (CypCut) diferenciando grabado superficial de cotas/guías y perforaciones pasantes de anclaje, junto con nesting en chapa completa."},
+      {"heading": "Resultado en Taller", "text": "Eliminación de mediciones manuales repetitivas con cinta y escuadra, logrando repetibilidad dimensional exacta (criterio Poka-Yoke) y cero errores de alineación en el punteado inicial."}
     ],
     "coverImage": {
       "src": "../assets/images/projects/matriz-maestra/matriz-maestra-05-producto-terminado.jpg",
@@ -52,8 +51,8 @@
     "context": "Desarrollo de herramental para fabricación industrial.",
     "problem": "Facilitar el posicionamiento repetible de piezas de distintos diámetros durante armado y soldadura.",
     "participation": "Diseño de la matriz maestra y preparación de la documentación para grabado y corte láser CNC en CypCut.",
-    "result": "El diseño contempla el rango Ø 600–1200 mm y las referencias de armado definidas para el proceso.",
-    "stack": ["SolidWorks", "CypCut", "Corte láser CNC", "Soldadura"],
+    "result": "Eliminación de mediciones manuales repetitivas y cero errores de alineación en el punteado inicial mediante referencias repetibles (criterio Poka-Yoke).",
+    "stack": ["Poka-Yoke", "SolidWorks", "CypCut"],
     "url": null,
     "limitations": "No se incluyen planos de fabricación ni archivos fuente en la publicación.",
     "gallery": [
@@ -66,18 +65,17 @@
   },
   {
     "id": "DMS-003",
-    "label": "Diseño CAD & Producción en Serie | SolidWorks & Láser CNC",
+    "label": "Calderería",
     "buttonLabel": "Ver proyecto completo / Galería",
-    "title": "Sistema Modular de Encofrados Metálicos — Cordón Cuneta, Moldes Rectos y Componentes",
+    "title": "Sistema Modular de Encofrados Metálicos: Cordón Cuneta, Moldes Rectos y Componentes",
     "category": "CAD & Manufactura",
     "status": "Experiencia profesional",
     "year": "2024–2026",
     "description": "Desarrollo integral en SolidWorks y preparación CNC para producción en serie de encofrados metálicos viales (cordón cuneta y moldes rectos), incluyendo escuadras de refuerzo, bolsillos de fijación y espaciadores cortos/largos.",
     "details": [
-      {"heading": "Alcance y Modularidad", "text": "Modelado 3D paramétrico de familias completas de moldes metálicos para cordón cuneta y veredas (tramos curvos y rectos), diseñados con piezas intercambiables para agilizar el armado y desmolde en obra."},
-      {"heading": "Componentes Desarrollados", "text": "Ingeniería de detalle y listados de materiales (BOM) para escuadras estructurales, bolsillos de anclaje, nervios y espaciadores cortos y largos que garantizan la estabilidad dimensional frente a la presión del hormigón."},
-      {"heading": "Optimización de Corte Láser (Nesting)", "text": "Diseño de layouts de corte encastrando piezas seriadas de geometría irregular sobre chapa entera, alcanzando ~95% de aprovechamiento de material y reduciendo tiempos de corte CNC."},
-      {"heading": "Resultado", "text": "Estandarización de lotes de fabricación y abastecimiento continuo a líneas de plegado y soldadura sin retrabajos."}
+      {"heading": "Modelado y Componentes", "text": "Modelado 3D paramétrico de familias completas de moldes curvos y rectos intercambiables, junto con ingeniería de detalle y BOM para escuadras estructurales, bolsillos de anclaje y espaciadores cortos y largos."},
+      {"heading": "Diseño Estructural", "text": "Diseño estructural dimensionado para soportar la presión del hormigón y el desmolde repetitivo sin deformaciones."},
+      {"heading": "Optimización de Nesting", "text": "Optimización de layouts de corte láser (nesting) encastrando piezas seriadas de geometría irregular sobre chapa entera con ~95% de aprovechamiento de material, estandarizando lotes de plegado y soldadura."}
     ],
     "coverImage": {
       "src": "../assets/images/projects/moldes-modulares/moldes-modulares-01-conjunto-3d.jpg",
@@ -86,41 +84,39 @@
     "context": "Desarrollo de encofrados metálicos para obra vial y premoldeado.",
     "problem": "Estandarizar la fabricación de familias de moldes y componentes modulares para su armado en obra.",
     "participation": "Modelado paramétrico, desarrollo de componentes, documentación BOM y preparación de nesting y corte láser CNC.",
-    "result": "Diseño orientado a lotes estandarizados y abastecimiento continuo de plegado y soldadura; el nesting descrito alcanzó aproximadamente 95% de aprovechamiento.",
-    "stack": ["SolidWorks", "Láser CNC", "Calderería", "BOM"],
+    "result": "El nesting descrito alcanzó aproximadamente 95% de aprovechamiento de chapa y estandarizó lotes de plegado y soldadura.",
+    "stack": ["Nesting CNC", "SolidWorks", "Producción en Serie"],
     "url": null,
     "limitations": "El ~95% corresponde al aprovechamiento reportado para el nesting descrito en este portfolio; no es una certificación externa. No se publican archivos fuente CAD/CNC.",
     "gallery": [
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-01-conjunto-3d.jpg", "alt": "Vista 3D en SolidWorks del conjunto modular de encofrado metálico", "caption": "Conjuntos Estructurales 3D (SolidWorks) — vista del conjunto principal de moldes para cordón cuneta."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-02-molde-recto-cad.jpg", "alt": "Modelo CAD de un tramo recto de encofrado con refuerzo longitudinal", "caption": "Conjuntos Estructurales 3D (SolidWorks) — desarrollo de moldes rectos con refuerzos longitudinales."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-03-componentes-cad.jpg", "alt": "Representación CAD de una serie de componentes modulares", "caption": "Componentes Modulares — visualización CAD de piezas seriadas para el sistema de moldes."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-04-componentes-cortados.jpg", "alt": "Lote de componentes metálicos cortados y apilados", "caption": "Componentes Modulares — lote de piezas cortadas en chapa, listo para plegado y armado."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-05-moldes-en-planta.jpg", "alt": "Piezas de moldes metálicos dispuestas en una mesa de corte", "caption": "Conjuntos Estructurales — piezas de moldes metálicos en proceso de fabricación en planta."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-06-bolsillo-anclaje.jpg", "alt": "Detalle de un bolsillo metálico de anclaje", "caption": "Componentes Modulares — detalle de bolsillo de anclaje cortado en chapa."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-07-espaciadores.jpg", "alt": "Espaciador metálico largo junto a una chapa con piezas cortadas", "caption": "Componentes Modulares — desarrollo de espaciadores y placas de unión."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-08-lote-componentes.jpg", "alt": "Lote de piezas cortadas por láser sobre la mesa de la máquina", "caption": "Componentes Modulares — piezas seriadas preparadas para plegado y ensamble."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-09-nesting-cad.jpg", "alt": "Nesting CAD de componentes modulares repetidos", "caption": "Nesting y Corte Láser CNC en Serie — encastre CAD de componentes para producción seriada."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-10-encastre-chapa.jpg", "alt": "Piezas irregulares encastradas en una chapa completa", "caption": "Nesting y Corte Láser CNC en Serie — aprovechamiento de chapa completa con piezas anidadas."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-11-trayectorias-cnc.jpg", "alt": "Trayectorias CNC de corte para un lote de componentes metálicos", "caption": "Nesting y Corte Láser CNC en Serie — configuración de trayectorias de corte para lotes."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-12-nesting-cypcut.jpg", "alt": "Layout de nesting con trayectorias diferenciadas en el controlador láser", "caption": "Nesting y Corte Láser CNC en Serie — layout de componentes en el controlador de corte."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-13-corte-laser-planta.jpg", "alt": "Lote de piezas cortadas sobre la mesa de una máquina láser CNC", "caption": "Nesting y Corte Láser CNC en Serie — chapa y lotes cortados listos para plegado y soldadura."}
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-01-conjunto-3d.jpg", "alt": "Vista 3D en SolidWorks del conjunto modular de encofrado metálico", "caption": "Conjunto estructural — vista 3D de moldes para cordón cuneta."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-02-molde-recto-cad.jpg", "alt": "Modelo CAD de un tramo recto de encofrado con refuerzo longitudinal", "caption": "Moldes rectos — tramo con refuerzo longitudinal modelado en CAD."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-03-componentes-cad.jpg", "alt": "Representación CAD de una serie de componentes modulares", "caption": "Componentes modulares — piezas seriadas diseñadas para el sistema de moldes."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-06-bolsillo-anclaje.jpg", "alt": "Detalle de un bolsillo metálico de anclaje", "caption": "Bolsillos de anclaje — componente metálico para fijación del conjunto."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-07-espaciadores.jpg", "alt": "Espaciador metálico largo junto a una chapa con piezas cortadas", "caption": "Espaciadores — componente largo y piezas de unión del sistema."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-09-nesting-cad.jpg", "alt": "Nesting CAD de componentes modulares repetidos", "caption": "Nesting CNC — encastre CAD de componentes para producción seriada."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-10-encastre-chapa.jpg", "alt": "Piezas irregulares encastradas en una chapa completa", "caption": "Nesting CNC — distribución de piezas irregulares sobre chapa completa."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-11-trayectorias-cnc.jpg", "alt": "Trayectorias CNC de corte para un lote de componentes metálicos", "caption": "Trayectorias CNC — preparación de corte para un lote de componentes."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-12-nesting-cypcut.jpg", "alt": "Layout de nesting con trayectorias diferenciadas en el controlador láser", "caption": "CypCut — layout de nesting configurado para corte láser."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-04-componentes-cortados.jpg", "alt": "Lote de componentes metálicos cortados y apilados", "caption": "Piezas cortadas — componentes preparados para plegado y armado."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-08-lote-componentes.jpg", "alt": "Lote de piezas cortadas por láser sobre la mesa de la máquina", "caption": "Lote de producción — piezas seriadas listas para plegado y ensamble."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-05-moldes-en-planta.jpg", "alt": "Tramos de moldes metálicos dispuestos en planta", "caption": "Fabricación en planta — tramos y componentes de moldes en revisión."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-13-corte-laser-planta.jpg", "alt": "Lote de piezas cortadas sobre la mesa de una máquina láser CNC", "caption": "Corte láser CNC — piezas cortadas en planta para plegado y soldadura."}
     ]
   },
   {
     "id": "DMS-004",
-    "label": "Diseño Mecánico & Estructural | SolidWorks & Manufactura",
+    "label": "Diseño Mecánico",
     "buttonLabel": "Ver proyecto completo / Galería",
-    "title": "Máquina Fabricadora de Caños — Diseño de Estructura, Eje y Soportes",
+    "title": "Máquina Fabricadora de Caños: Estructura, Eje y Soportes",
     "category": "CAD & Manufactura",
     "status": "Experiencia profesional",
     "year": "2024–2026",
     "description": "Modelado 3D paramétrico en SolidWorks y documentación de fabricación (planos y BOM) para los subconjuntos críticos de maquinaria industrial fabricadora de caños: bastidor estructural, eje mecanizado y soportes.",
     "details": [
-      {"heading": "Alcance del Proyecto", "text": "Desarrollo CAD integral, despiece técnico y generación de listas de materiales (BOM) para los conjuntos mecánicos y estructurales de máquina productora de caños."},
-      {"heading": "Estructura y Bastidor", "text": "Diseño de chasis principal en perfiles y chapa estructural de alto espesor, con refuerzos estratégicos para absorber esfuerzos mecánicos y vibración continua en operación."},
-      {"heading": "Eje Principal", "text": "Modelado de precisión para mecanizado (diámetros de asiento, chaveteros, alojamientos y tolerancias geométricas), asegurando alineación y durabilidad en el tren de trabajo."},
-      {"heading": "Soportes y Vincularidad", "text": "Diseño de soportes de montaje y bases de sujeción optimizados para corte láser CNC, plegado y soldadura en taller."},
-      {"heading": "Resultado", "text": "Integración mecánica sin interferencias entre piezas de calderería y mecanizado, estandarizando el proceso de fabricación y mantenimiento."}
+      {"heading": "Estructura", "text": "Diseño de chasis principal reforzado en perfiles y chapa estructural de alto espesor para absorber cargas dinámicas y vibración continua en operación."},
+      {"heading": "Eje Principal", "text": "Modelado de precisión del eje principal con escalonamientos, chaveteros y tolerancias de ajuste para mecanizado, asegurando alineación y durabilidad en el tren de trabajo."},
+      {"heading": "Soportes y Fabricación", "text": "Desarrollo de soportes de montaje y bases de sujeción optimizados para corte láser CNC, plegado y soldadura sin interferencias entre piezas de calderería y mecanizado."}
     ],
     "coverImage": {
       "src": "../assets/images/projects/maquina-canos/maquina-canos-01-estructura-general.jpg",
@@ -130,38 +126,37 @@
     "problem": "Desarrollar y documentar los subconjuntos estructurales y mecánicos principales de la máquina.",
     "participation": "Modelado 3D paramétrico, despiece técnico y preparación de planos y listas de materiales.",
     "result": "Subconjuntos estructurales y mecanizados integrados para estandarizar fabricación y mantenimiento.",
-    "stack": ["SolidWorks", "Modelado 3D", "BOM", "Manufactura"],
+    "stack": ["Estructuras", "SolidWorks", "BOM"],
     "url": null,
     "limitations": "No se publican archivos fuente CAD ni planos de fabricación.",
     "gallery": [
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-01-estructura-general.jpg", "alt": "Vista CAD de la estructura circular principal y sus soportes", "caption": "Estructura principal — vista general del conjunto circular y los soportes asociados."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-02-soporte-estructural.jpg", "alt": "Detalle CAD de un soporte estructural unido al conjunto", "caption": "Soportes y subconjuntos — detalle de soporte y unión al bastidor."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-03-seccion-circular.jpg", "alt": "Modelo CAD de una sección circular del conjunto", "caption": "Estructura principal — modelado de una sección circular de la máquina."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-04-estructura-circular.jpg", "alt": "Vista CAD de la estructura circular en SolidWorks", "caption": "Estructura principal — vista de desarrollo CAD del conjunto circular."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-05-eje-entre-apoyos.jpg", "alt": "Vista CAD del eje dispuesto entre dos apoyos", "caption": "Soportes y subconjuntos de montaje — disposición del eje entre apoyos."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-01-estructura-general.jpg", "alt": "Vista CAD de la estructura circular principal y sus soportes", "caption": "Estructura principal — vista general del conjunto y sus soportes."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-03-seccion-circular.jpg", "alt": "Modelo CAD de una sección circular del conjunto", "caption": "Estructura principal — sección circular modelada en CAD."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-04-estructura-circular.jpg", "alt": "Vista CAD de la estructura circular en SolidWorks", "caption": "Estructura principal — desarrollo CAD del conjunto circular."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-05-eje-entre-apoyos.jpg", "alt": "Vista CAD del eje dispuesto entre dos apoyos", "caption": "Eje y apoyos — disposición del eje principal entre apoyos."},
       {"src": "../assets/images/projects/maquina-canos/maquina-canos-06-apoyos-y-eje.jpg", "alt": "Modelo CAD de apoyos y eje principal", "caption": "Eje y componentes mecanizados — configuración CAD de apoyos y eje."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-07-despiece-lineal-eje.jpg", "alt": "Vista explosionada lineal del eje y sus componentes", "caption": "Eje y componentes mecanizados — despiece lineal del eje y sus componentes."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-08-despiece-conjunto.jpg", "alt": "Vista explosionada de un conjunto cilíndrico", "caption": "Despiece mecánico — vista explosionada del conjunto cilíndrico y sus componentes."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-09-detalle-eje-acople.jpg", "alt": "Detalle CAD del eje principal y sus elementos de acople", "caption": "Eje principal — vista de detalle del eje y los elementos de acople."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-10-carcasa-y-soporte.jpg", "alt": "Detalle CAD de carcasa y elementos de soporte", "caption": "Estructura principal — detalle de carcasa y elementos de soporte."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-11-geometria-anular.jpg", "alt": "Vista parcial de la geometría anular en un dibujo técnico", "caption": "Documentación técnica — geometría de referencia del componente anular."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-12-soporte-chapa.jpg", "alt": "Vista isométrica de un soporte de chapa", "caption": "Documentación técnica — representación de soporte de chapa y geometría de montaje."}
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-07-despiece-lineal-eje.jpg", "alt": "Vista explosionada lineal del eje y sus componentes", "caption": "Eje mecanizado — despiece lineal de los componentes."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-09-detalle-eje-acople.jpg", "alt": "Detalle CAD del eje principal y sus elementos de acople", "caption": "Eje principal — detalle del eje y los elementos de acople."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-08-despiece-conjunto.jpg", "alt": "Vista explosionada de un conjunto cilíndrico", "caption": "Subconjunto mecánico — vista explosionada de componentes cilíndricos."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-02-soporte-estructural.jpg", "alt": "Detalle CAD de un soporte estructural unido al conjunto", "caption": "Soportes de montaje — detalle de soporte estructural y unión al bastidor."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-10-carcasa-y-soporte.jpg", "alt": "Detalle CAD de carcasa y elementos de soporte", "caption": "Soportes de montaje — carcasa y elementos vinculados al conjunto."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-12-soporte-chapa.jpg", "alt": "Vista isométrica de un soporte de chapa", "caption": "Soportes de montaje — geometría de un soporte de chapa."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-11-geometria-anular.jpg", "alt": "Vista parcial de la geometría anular en un dibujo técnico", "caption": "Documentación técnica — geometría de referencia del componente anular."}
     ]
   },
   {
     "id": "DMS-005",
-    "label": "Diseño CAD & Calderería | SolidWorks & Láser CNC",
+    "label": "Chapa Metálica",
     "buttonLabel": "Ver proyecto completo / Galería",
-    "title": "Batea Regadora / Equipo Térmico Vial — Desarrollo Integral y Fabricación",
+    "title": "Batea Regadora / Equipo Térmico Vial",
     "category": "CAD & Manufactura",
     "status": "Experiencia profesional",
     "year": "2024–2026",
     "description": "Modelado 3D paramétrico en SolidWorks, desarrollo de chapa metálica (rolado y plegado), nesting para corte láser CNC y seguimiento de fabricación en planta de equipo vial de riego térmico.",
     "details": [
-      {"heading": "Alcance del Proyecto", "text": "Ingeniería de detalle completa desde el diseño 3D hasta el acompañamiento en taller, abarcando despiece, desarrollo de chapas y planos de fabricación."},
-      {"heading": "Desafío Técnico (Chapa Metálica)", "text": "Diseño de encastre estructural entre cuerpo cilíndrico rolado y chasis plegado, dimensionamiento de eje y tren rodante, y soporte trasero para cilindro y circuito de gas/quemador."},
-      {"heading": "Optimización CNC (Nesting)", "text": "Preparación de archivos DXF y layouts de corte láser encastrando componentes compatibles sobre chapas de gran formato (~4064 × 957 mm) para maximizar el aprovechamiento de material."},
-      {"heading": "Resultado", "text": "Ajuste dimensional directo en plegado y armado en planta sin retrabajos, logrando un equipo robusto listo para operación en obra."}
+      {"heading": "Ingeniería de Detalle", "text": "Diseño de encastre estructural entre cuerpo cilíndrico rolado y chasis plegado, dimensionamiento de eje y tren rodante, y soporte trasero para cilindro y circuito de gas/quemador."},
+      {"heading": "Nesting CNC", "text": "Preparación de archivos DXF y layouts de corte láser encastrando componentes compatibles sobre chapas de gran formato (~4064 × 957 mm) para maximizar el aprovechamiento de material."},
+      {"heading": "Resultado", "text": "Ajuste dimensional directo en plegado y armado en taller sin retrabajos, logrando un equipo robusto listo para operación en obra."}
     ],
     "coverImage": {
       "src": "../assets/images/projects/batea-regadora/batea-05-producto-vista-general.jpg",
@@ -171,7 +166,7 @@
     "problem": "Integrar cuerpo cilíndrico, chasis plegado, tren rodante y soporte del circuito térmico en un equipo fabricable.",
     "participation": "Modelado paramétrico, desarrollo de chapa, nesting CNC y seguimiento del armado en planta.",
     "result": "Equipo fabricado con ajuste dimensional directo en plegado y armado sin retrabajos.",
-    "stack": ["SolidWorks", "Chapa metálica", "Láser CNC", "Rolado", "Plegado", "Soldadura"],
+    "stack": ["Calderería", "SolidWorks", "Láser CNC"],
     "url": null,
     "limitations": "No se publican archivos DXF ni archivos fuente CAD/CAM.",
     "gallery": [
@@ -194,17 +189,16 @@
   },
   {
     "id": "DMS-006",
-    "label": "Servicio Postventa & Manufactura CNC | SolidWorks & DXF/DWG",
+    "label": "Postventa",
     "buttonLabel": "Ver proyecto completo / Galería",
     "title": "Ingeniería de Postventa, Repuestos y Corte Láser CNC a Demanda",
     "category": "CAD & Manufactura",
     "status": "Experiencia profesional",
-    "description": "Reconstrucción dimensional de repuestos, actualización de planos técnicos y preparación de archivos DXF/DWG para corte láser CNC y plegado destinados al servicio postventa y mantenimiento de maquinaria industrial.",
+    "description": "Reconstrucción dimensional de repuestos, actualización de planos técnicos y preparación de archivos DXF/DWG para corte láser CNC y plegado destinados al servicio postventa y mantenimiento industrial.",
     "details": [
-      {"heading": "Alcance del Proyecto", "text": "Soporte técnico continuo al área de postventa y producción dentro de planta metalúrgica, resolviendo requerimientos de repuestos, mejoras funcionales sobre equipos en campo y cortes CNC a medida."},
-      {"heading": "Ingeniería de Repuestos y Relevamiento", "text": "Reconstrucción CAD en SolidWorks de piezas desgastadas o sin documentación histórica a partir de mediciones físicas directas (relevamiento dimensional), asegurando intercambiabilidad exacta en equipos ya entregados."},
-      {"heading": "Preparación y Optimización CNC", "text": "Generación de planos de fabricación, desarrollo de chapa y layouts de nesting en archivos DXF/DWG para corte láser CNC y plegado de lotes unitarios y series cortas."},
-      {"heading": "Resultado", "text": "Reducción de tiempos de respuesta para clientes en mantenimiento y garantía, estandarización documental de repuestos y continuidad operativa de la maquinaria en obra."}
+      {"heading": "Relevamiento e Intercambiabilidad", "text": "Relevamiento físico y reconstrucción CAD en SolidWorks de piezas de desgaste sin documentación histórica para garantizar intercambiabilidad exacta en equipos ya entregados en campo."},
+      {"heading": "Preparación CNC", "text": "Generación de planos de fabricación, desarrollo de chapa y layouts de nesting rápido en archivos DXF/DWG para corte láser CNC y plegado de lotes unitarios, urgencias de taller y series cortas."},
+      {"heading": "Resultado", "text": "Reducción de tiempos de respuesta para clientes en mantenimiento y garantía, estandarizando la documentación de repuestos."}
     ],
     "coverImage": {
       "src": "../assets/images/projects/postventa/postventa-12-pieza-fabricada-frontal.jpg",
@@ -213,8 +207,8 @@
     "context": "Soporte técnico continuo al área de postventa y producción dentro de planta metalúrgica.",
     "problem": "Resolver requerimientos de repuestos, mejoras funcionales sobre equipos en campo y cortes CNC a medida.",
     "participation": "Reconstrucción dimensional y CAD en SolidWorks, actualización de planos, desarrollo de chapa y preparación de DXF/DWG para corte láser CNC y plegado.",
-    "result": "Reducción de tiempos de respuesta para clientes en mantenimiento y garantía, estandarización documental de repuestos y continuidad operativa de la maquinaria en obra.",
-    "stack": ["SolidWorks", "DXF/DWG", "Corte láser CNC", "Plegado", "Postventa"],
+    "result": "Reducción de tiempos de respuesta para clientes en mantenimiento y garantía, estandarizando la documentación de repuestos.",
+    "stack": ["Relevamiento CAD", "DXF/DWG", "Láser CNC"],
     "url": null,
     "limitations": "No se publican archivos DXF/DWG, planos técnicos ni archivos fuente CAD/CAM.",
     "gallery": [
@@ -235,17 +229,16 @@
   },
   {
     "id": "DMS-007",
-    "label": "Diseño Mecánico & Herramental Vial | SolidWorks & Láser CNC",
+    "label": "Diseño Mecánico",
     "buttonLabel": "Ver proyecto completo / Galería",
     "title": "Saca Estacas Mecánico — Herramienta Extractora para Encofrados Viales",
     "category": "CAD & Manufactura",
     "status": "Experiencia profesional",
     "description": "Modelado 3D paramétrico en SolidWorks, despiece técnico y preparación para corte láser CNC de herramienta extractora de estacas por palanca mecánica, diseñada para agilizar el desencofrado en obra vial.",
     "details": [
-      {"heading": "Objetivo y Aplicación", "text": "Complementar el sistema de moldes metálicos para cordón cuneta y veredas, permitiendo extraer verticalmente estacas de acero clavadas en terreno compactado sin doblarlas ni exigir sobreesfuerzos físicos al operario."},
-      {"heading": "Desarrollo Mecánico (SolidWorks)", "text": "Diseño de mecanismo de palanca con alta ventaja mecánica compuesto por brazo de accionamiento en perfil estructural, base de apoyo articulada, pernos de pivote y mordaza/uña de agarre autocentrante."},
-      {"heading": "Preparación CNC y Manufactura", "text": "Elaboración de planos de fabricación, lista de materiales (BOM) y archivos DXF para corte láser CNC en chapa de alto espesor, optimizando el encastre de componentes para soldadura en taller."},
-      {"heading": "Resultado", "text": "Herramienta robusta, ergonómica y estandarizada para producción en serie, prolongando la vida útil de las estacas de obra y reduciendo tiempos de desarmado."}
+      {"heading": "Diseño Mecánico", "text": "Desarrollo de mecanismo de palanca con alta ventaja mecánica compuesto por brazo de accionamiento en perfil estructural, base de apoyo articulada, pernos de pivote y mordaza autocentrante para extraer verticalmente estacas de acero clavadas en terreno compactado sin doblarlas."},
+      {"heading": "Documentación CNC", "text": "Elaboración de planos de fabricación, lista de materiales (BOM) y archivos DXF para corte láser CNC en chapa de alto espesor, optimizando el encastre de componentes para soldadura en taller."},
+      {"heading": "Resultado", "text": "Estandarización de herramienta ergonómica para producción en serie, prolongando la vida útil de las estacas de obra y reduciendo tiempos de desarmado."}
     ],
     "coverImage": {
       "src": "../assets/images/projects/saca-estacas/extractor-02-modelo-conjunto.jpg",
@@ -254,8 +247,8 @@
     "context": "Herramienta complementaria para desencofrado de cordón cuneta y veredas en obra vial.",
     "problem": "Extraer verticalmente estacas de acero de terreno compactado sin doblarlas ni exigir sobreesfuerzos al operario.",
     "participation": "Modelado paramétrico de palanca, base articulada y mordaza; despiece y preparación de documentación para corte láser CNC.",
-    "result": "Herramienta robusta y estandarizada para producción en serie, orientada a prolongar la vida útil de las estacas y reducir tiempos de desarmado.",
-    "stack": ["SolidWorks", "Diseño mecánico", "BOM", "DXF", "Corte láser CNC", "Soldadura"],
+    "result": "Herramienta ergonómica estandarizada para producción en serie, que prolonga la vida útil de las estacas y reduce los tiempos de desarmado.",
+    "stack": ["Herramental Vial", "SolidWorks", "Láser CNC"],
     "url": null,
     "limitations": "No se publican archivos DXF, planos de fabricación ni archivos fuente CAD/CAM.",
     "gallery": [

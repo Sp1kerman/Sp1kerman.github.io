@@ -1,39 +1,38 @@
 [
   {
     "id": "DMS-001",
-    "label": "CAD Design & Manufacturing | SolidWorks",
+    "label": "Mechanical Design",
     "buttonLabel": "View full project / Gallery",
-    "title": "Complete Redesign & CAD Reconstruction — Concrete Vibrating Table",
+    "title": "Complete Redesign and CAD Reconstruction: Concrete Vibrating Table",
     "category": "CAD & Manufacturing",
     "description": "On-site dimensional survey, parametric 3D modeling in SolidWorks, and complete redesign of manufacturing drawings, exploded views and bills of materials (BOM) for precast concrete machinery.",
     "details": [
-      {"heading": "Challenge & Scope", "text": "Complete dimensional reconstruction from existing equipment and standardization of technical documentation for series manufacturing."},
-      {"heading": "Structure & Suspension", "text": "Modeling of the lower frame, structural support stands, sets of curved 3-leaf springs and a trussed upper deck with reinforcing ribs."},
-      {"heading": "Vibrating Unit (Eccentric Mechanism)", "text": "Complete development of the mechanical assembly comprising a machined keyed shaft, eccentric sleeve, housing with inspection window, bolted covers and pulley, including an exploded assembly drawing and numbered BOM (16 components)."},
-      {"heading": "Result", "text": "Engineering documentation ready for laser cutting, machining and shop-floor assembly without rework."}
+      {"heading": "Structure and Suspension", "text": "Complete dimensional reconstruction from existing equipment of the lower frame, structural support stands, sets of curved 3-leaf springs, and trussed upper deck with reinforcing ribs."},
+      {"heading": "Vibrating Unit", "text": "End-to-end development of the vibrating unit comprising a machined eccentric shaft with keyway, eccentric sleeve, housing with inspection window, bolted covers and pulley, including an exploded assembly drawing and numbered BOM of 16 components."},
+      {"heading": "Result", "text": "Standardized technical documentation ready for laser cutting, machining and shop-floor assembly without rework."}
     ],
-    "stack": ["SolidWorks"],
+    "stack": ["SolidWorks", "BOM", "Reverse Engineering"],
     "url": null,
     "gallery": [
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-01-vista-general.jpg", "alt": "Overall view of the yellow vibrating table on the shop floor", "caption": "3. Fabrication and real assembly — vibrating table on the shop floor"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-02-croquis-ballesta.jpg", "alt": "SolidWorks dimensional sketch of a leaf spring", "caption": "2. Structure and suspension — leaf-spring dimensional sketch"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-03-modelo-ballesta.jpg", "alt": "Three-dimensional model of a curved leaf spring", "caption": "2. Structure and suspension — 3D leaf-spring model"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-04-perfil-ballesta.jpg", "alt": "CAD profile of a leaf spring", "caption": "2. Structure and suspension — leaf-spring profile"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-05-ejes-mecanizados.jpg", "alt": "Machined shafts arranged on a workshop bench", "caption": "3. Fabrication and real assembly — machined shafts in the workshop"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-06-eje-camisa-excentrica.jpg", "alt": "CAD model of a machined shaft with an eccentric sleeve", "caption": "1. Vibrating unit — CAD model of shaft and eccentric sleeve"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-07-explosion-mecanismo.jpg", "alt": "Exploded view of the housing, shaft, eccentric sleeve and pulley", "caption": "1. Exploded view and eccentric mechanism"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-08-vistas-estructura.jpg", "alt": "Orthographic and isometric views of the structure", "caption": "2. 3D modeling — structure views"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-09-componentes-cad.jpg", "alt": "CAD components modeled for the table assembly", "caption": "2. CAD modeling — structural components"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-10-ballestas-montadas.jpg", "alt": "Leaf springs and supports installed on the vibrating table", "caption": "3. Suspension — leaf springs installed on the shop floor"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-11-vibrador-instalado.jpg", "alt": "Vibrating unit mounted beneath the deck", "caption": "3. Vibrating unit — assembly installed beneath the deck"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-12-estructura-elasticos.jpg", "alt": "CAD model of the lower frame, support stands and spring sets", "caption": "2. 3D modeling — structure and spring sets"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-13-conjunto-tecnico.jpg", "alt": "Technical view of the trussed assembly and its supports", "caption": "1. Exploded assembly — assembly and numbered components"},
-      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-14-detalle-estructura.jpg", "alt": "CAD detail of the frame and suspension supports", "caption": "2. CAD modeling — frame and support detail"}
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-01-vista-general.jpg", "alt": "Overall view of the yellow vibrating table on the shop floor", "caption": "Overview — reconstructed vibrating table assembled on the shop floor."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-07-explosion-mecanismo.jpg", "alt": "Exploded view of the housing, shaft, eccentric sleeve and pulley", "caption": "Eccentric mechanism — exploded housing, shaft, sleeve, covers and pulley."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-06-eje-camisa-excentrica.jpg", "alt": "CAD model of a machined shaft with an eccentric sleeve", "caption": "Vibrating unit — CAD model of the machined shaft and eccentric sleeve."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-13-conjunto-tecnico.jpg", "alt": "Technical view of the trussed assembly and its supports", "caption": "Technical documentation — structural assembly and numbered components."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-02-croquis-ballesta.jpg", "alt": "SolidWorks dimensional sketch of a leaf spring", "caption": "Structure and suspension — dimensional leaf-spring sketch."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-03-modelo-ballesta.jpg", "alt": "Three-dimensional model of a curved leaf spring", "caption": "Structure and suspension — 3D model of the curved leaf spring."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-04-perfil-ballesta.jpg", "alt": "CAD profile of a leaf spring", "caption": "Structure and suspension — CAD-developed leaf-spring profile."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-08-vistas-estructura.jpg", "alt": "Orthographic and isometric views of the structure", "caption": "Structure — orthographic and isometric assembly views."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-09-componentes-cad.jpg", "alt": "CAD components modeled for the table assembly", "caption": "Structure — modeled components for the table assembly."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-12-estructura-elasticos.jpg", "alt": "CAD model of the lower frame, support stands and spring sets", "caption": "Structure and suspension — lower frame, support stands and spring sets."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-14-detalle-estructura.jpg", "alt": "CAD detail of the frame and suspension supports", "caption": "Structure — frame and suspension-support detail."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-05-ejes-mecanizados.jpg", "alt": "Machined shafts arranged on a workshop bench", "caption": "Fabrication and assembly — machined shafts in the workshop."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-10-ballestas-montadas.jpg", "alt": "Leaf springs and supports installed on the vibrating table", "caption": "Fabrication and assembly — installed leaf springs and supports."},
+      {"src": "../assets/images/projects/mesa-vibratoria/mesa-vibratoria-11-vibrador-instalado.jpg", "alt": "Vibrating unit mounted beneath the deck", "caption": "Fabrication and assembly — vibrating unit installed beneath the deck."}
     ]
   },
   {
     "id": "DMS-002",
-    "label": "CAD & CNC Design | SolidWorks & CypCut",
+    "label": "CNC Tooling",
     "buttonLabel": "View full project / Gallery",
     "title": "Master Assembly & Welding Fixture (Multi-diameter 600–1200 mm)",
     "category": "CAD & Manufacturing",
@@ -41,9 +40,9 @@
     "year": "2024–2026",
     "description": "Design of a multi-diameter assembly jig with CNC laser engraving and cutting to standardize positioning and welding of structures for pipe-making machines on the shop floor.",
     "details": [
-      {"heading": "Objective", "text": "Eliminate repetitive manual tape-and-square measurements on the shop floor, reducing assembly time and preventing alignment errors."},
-      {"heading": "Technical Development", "text": "Parametric 2D modeling in SolidWorks, integrating four standard sizes (600, 800, 1000 and 1200 mm) into a single reference matrix; setup of engraving and cutting layers in the CNC laser controller (CypCut); and nesting on a full sheet."},
-      {"heading": "Production Impact", "text": "Drastic reduction in operator setup times, exact dimensional repeatability (Poka-Yoke principle), and zero rework during initial tacking."}
+      {"heading": "Parametric Design", "text": "Fully defined parametric sketch in SolidWorks integrating four standard concentric diameters (600, 800, 1000 and 1200 mm) in a single reference matrix."},
+      {"heading": "CNC Setup", "text": "CNC laser-controller (CypCut) layers configured to distinguish surface engraving of dimensions/guides from through-holes for anchoring, together with full-sheet nesting."},
+      {"heading": "Shop-Floor Result", "text": "Eliminated repetitive tape-and-square measurements, achieving exact dimensional repeatability (Poka-Yoke criterion) and zero alignment errors during initial tacking."}
     ],
     "coverImage": {
       "src": "../assets/images/projects/matriz-maestra/matriz-maestra-05-producto-terminado.jpg",
@@ -52,8 +51,8 @@
     "context": "Tooling development for industrial manufacturing.",
     "problem": "Support repeatable positioning of different-diameter parts during assembly and welding.",
     "participation": "Designed the master fixture and prepared documentation for engraving and CNC laser cutting in CypCut.",
-    "result": "The design covers the Ø 600–1200 mm range and the assembly references defined for the process.",
-    "stack": ["SolidWorks", "CypCut", "CNC laser cutting", "Welding"],
+    "result": "Eliminated repetitive manual measurements and achieved zero alignment errors during initial tacking through repeatable references (Poka-Yoke criterion).",
+    "stack": ["Poka-Yoke", "SolidWorks", "CypCut"],
     "url": null,
     "limitations": "Manufacturing drawings and source files are not included in the publication.",
     "gallery": [
@@ -66,18 +65,17 @@
   },
   {
     "id": "DMS-003",
-    "label": "CAD Design & Serial Production | SolidWorks & CNC Laser",
+    "label": "Sheet-Metal Fabrication",
     "buttonLabel": "View full project / Gallery",
-    "title": "Modular Steel Formwork System — Curb-and-Gutter, Straight Molds & Components",
+    "title": "Modular Steel Formwork System: Curb-and-Gutter, Straight Molds & Components",
     "category": "CAD & Manufacturing",
     "status": "Professional experience",
     "year": "2024–2026",
-    "description": "End-to-end SolidWorks design and CNC preparation for serial production of road-construction steel formwork (curb-and-gutter and straight molds), including reinforcing brackets, anchor pockets, and short and long spacers.",
+    "description": "End-to-end SolidWorks design and CNC preparation for serial production of road-construction steel formwork (curb-and-gutter and straight molds), including reinforcing brackets, fixing pockets, and short/long spacers.",
     "details": [
-      {"heading": "Scope & Modularity", "text": "Parametric 3D modeling of complete families of steel molds for curb-and-gutter and sidewalks (curved and straight sections), designed with interchangeable parts to speed up assembly and stripping on site."},
-      {"heading": "Developed Components", "text": "Detailed engineering and bills of materials (BOM) for structural brackets, anchor pockets, ribs, and short and long spacers that maintain dimensional stability under concrete pressure."},
-      {"heading": "Laser-Cutting Optimization (Nesting)", "text": "Design of cutting layouts nesting serial parts with irregular geometry on full sheets, achieving ~95% material utilization and reducing CNC cutting time."},
-      {"heading": "Result", "text": "Standardized manufacturing batches and continuous supply to bending and welding lines without rework."}
+      {"heading": "Modeling and Components", "text": "Parametric 3D modeling of complete families of interchangeable curved and straight molds, with detailed engineering and BOMs for structural brackets, anchor pockets, and short and long spacers."},
+      {"heading": "Structural Design", "text": "Structural design sized to withstand concrete pressure and repeated stripping without deformation."},
+      {"heading": "Nesting Optimization", "text": "Optimized laser-cutting layouts nesting serial irregular parts on full sheets with ~95% material utilization, standardizing bending and welding batches."}
     ],
     "coverImage": {
       "src": "../assets/images/projects/moldes-modulares/moldes-modulares-01-conjunto-3d.jpg",
@@ -86,41 +84,39 @@
     "context": "Steel formwork development for road construction and precast work.",
     "problem": "Standardize the manufacture of mold families and modular components for on-site assembly.",
     "participation": "Parametric modeling, component development, BOM documentation, and CNC laser nesting and cutting preparation.",
-    "result": "Design for standardized batches and continuous bending and welding supply; the described nesting achieved approximately 95% material utilization.",
-    "stack": ["SolidWorks", "CNC Laser Cutting", "Sheet Metal", "BOM"],
+    "result": "The described nesting achieved approximately 95% sheet utilization and standardized bending and welding batches.",
+    "stack": ["CNC Nesting", "SolidWorks", "Serial Production"],
     "url": null,
     "limitations": "The ~95% figure is the material utilization reported for the nesting described in this portfolio; it is not an external certification. CAD/CNC source files are not published.",
     "gallery": [
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-01-conjunto-3d.jpg", "alt": "SolidWorks 3D view of the modular steel formwork assembly", "caption": "3D Structural Assemblies (SolidWorks) — main formwork assembly for curb-and-gutter."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-02-molde-recto-cad.jpg", "alt": "CAD model of a straight formwork section with a longitudinal reinforcement", "caption": "3D Structural Assemblies (SolidWorks) — straight molds with longitudinal reinforcements."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-03-componentes-cad.jpg", "alt": "CAD view of a series of modular components", "caption": "Modular Components — CAD view of serial parts for the mold system."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-04-componentes-cortados.jpg", "alt": "Batch of cut steel components stacked together", "caption": "Modular Components — sheet-cut parts ready for bending and assembly."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-05-moldes-en-planta.jpg", "alt": "Steel mold parts arranged on a cutting table", "caption": "Structural Assemblies — steel mold parts during shop-floor manufacturing."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-06-bolsillo-anclaje.jpg", "alt": "Detail of a steel anchor pocket", "caption": "Modular Components — detail of a sheet-cut anchor pocket."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-07-espaciadores.jpg", "alt": "Long steel spacer beside a sheet with cut parts", "caption": "Modular Components — development of spacers and joining plates."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-08-lote-componentes.jpg", "alt": "Batch of laser-cut parts on the machine table", "caption": "Modular Components — serial parts prepared for bending and assembly."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-09-nesting-cad.jpg", "alt": "CAD nesting layout of repeated modular components", "caption": "Serial CNC Laser Nesting and Cutting — CAD nesting of components for serial production."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-10-encastre-chapa.jpg", "alt": "Irregular parts nested on a full sheet", "caption": "Serial CNC Laser Nesting and Cutting — full-sheet utilization with nested parts."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-11-trayectorias-cnc.jpg", "alt": "CNC cutting paths for a batch of steel components", "caption": "Serial CNC Laser Nesting and Cutting — cutting-path setup for production batches."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-12-nesting-cypcut.jpg", "alt": "Nesting layout with differentiated paths in the laser controller", "caption": "Serial CNC Laser Nesting and Cutting — component layout in the cutting controller."},
-      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-13-corte-laser-planta.jpg", "alt": "Batch of cut parts on a CNC laser machine bed", "caption": "Serial CNC Laser Nesting and Cutting — full sheet and cut batches ready for bending and welding."}
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-01-conjunto-3d.jpg", "alt": "SolidWorks 3D view of the modular steel formwork assembly", "caption": "Structural assembly — 3D view of curb-and-gutter formwork."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-02-molde-recto-cad.jpg", "alt": "CAD model of a straight formwork section with a longitudinal reinforcement", "caption": "Straight molds — CAD section with longitudinal reinforcement."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-03-componentes-cad.jpg", "alt": "CAD view of a series of modular components", "caption": "Modular components — serial parts designed for the formwork system."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-06-bolsillo-anclaje.jpg", "alt": "Detail of a steel anchor pocket", "caption": "Anchor pockets — steel component for securing the assembly."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-07-espaciadores.jpg", "alt": "Long steel spacer beside a sheet with cut parts", "caption": "Spacers — long component and joining parts for the system."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-09-nesting-cad.jpg", "alt": "CAD nesting layout of repeated modular components", "caption": "CNC nesting — CAD layout of components for serial production."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-10-encastre-chapa.jpg", "alt": "Irregular parts nested on a full sheet", "caption": "CNC nesting — irregular parts arranged on a full sheet."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-11-trayectorias-cnc.jpg", "alt": "CNC cutting paths for a batch of steel components", "caption": "CNC toolpaths — cutting setup for a component batch."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-12-nesting-cypcut.jpg", "alt": "Nesting layout with differentiated paths in the laser controller", "caption": "CypCut — nesting layout configured for laser cutting."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-04-componentes-cortados.jpg", "alt": "Batch of cut steel components stacked together", "caption": "Cut parts — components prepared for bending and assembly."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-08-lote-componentes.jpg", "alt": "Batch of laser-cut parts on the machine table", "caption": "Production batch — serial parts ready for bending and assembly."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-05-moldes-en-planta.jpg", "alt": "Steel mold sections arranged on the shop floor", "caption": "Shop-floor manufacturing — mold sections and components under review."},
+      {"src": "../assets/images/projects/moldes-modulares/moldes-modulares-13-corte-laser-planta.jpg", "alt": "Batch of cut parts on a CNC laser machine bed", "caption": "CNC laser cutting — parts cut on the shop floor for bending and welding."}
     ]
   },
   {
     "id": "DMS-004",
-    "label": "Mechanical & Structural Design | SolidWorks & Manufacturing",
+    "label": "Mechanical Design",
     "buttonLabel": "View full project / Gallery",
-    "title": "Pipe-Making Machine — Frame, Shaft and Support Design",
+    "title": "Pipe-Making Machine: Frame, Shaft and Supports",
     "category": "CAD & Manufacturing",
     "status": "Professional experience",
     "year": "2024–2026",
     "description": "Parametric 3D modeling in SolidWorks and manufacturing documentation (drawings and BOM) for critical subassemblies of industrial pipe-making machinery: structural frame, machined shaft and supports.",
     "details": [
-      {"heading": "Project Scope", "text": "End-to-end CAD development, technical breakdown and bills of materials (BOM) for the mechanical and structural assemblies of a pipe-making machine."},
-      {"heading": "Structure and Frame", "text": "Design of the main chassis in structural profiles and heavy-gauge sheet metal, with strategic reinforcements to absorb mechanical loads and continuous operating vibration."},
-      {"heading": "Main Shaft", "text": "Precision modeling for machining (bearing seats, keyways, housings and geometric tolerances), ensuring alignment and durability throughout the working assembly."},
-      {"heading": "Supports and Mounting", "text": "Design of mounting supports and fixtures optimized for CNC laser cutting, bending and shop-floor welding."},
-      {"heading": "Result", "text": "Interference-free mechanical integration between sheet-metal and machined parts, standardizing manufacturing and maintenance processes."}
+      {"heading": "Structure", "text": "Design of a reinforced main chassis in structural profiles and heavy-gauge structural sheet metal to withstand dynamic loads and continuous operating vibration."},
+      {"heading": "Main Shaft", "text": "Precision modeling of the main shaft with stepped diameters, keyways and machining fit tolerances, ensuring alignment and durability throughout the working assembly."},
+      {"heading": "Supports and Manufacturing", "text": "Development of mounting supports and fixtures optimized for CNC laser cutting, bending and welding, without interference between sheet-metal and machined parts."}
     ],
     "coverImage": {
       "src": "../assets/images/projects/maquina-canos/maquina-canos-01-estructura-general.jpg",
@@ -130,37 +126,36 @@
     "problem": "Develop and document the machine's main structural and mechanical subassemblies.",
     "participation": "Parametric 3D modeling, technical breakdown, and preparation of drawings and bills of materials.",
     "result": "Integrated structural and machined subassemblies to standardize manufacturing and maintenance.",
-    "stack": ["SolidWorks", "3D Modeling", "BOM", "Manufacturing"],
+    "stack": ["Structures", "SolidWorks", "BOM"],
     "url": null,
     "limitations": "CAD source files and manufacturing drawings are not published.",
     "gallery": [
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-01-estructura-general.jpg", "alt": "CAD view of the main circular structure and its supports", "caption": "Main structure — overall view of the circular assembly and associated supports."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-02-soporte-estructural.jpg", "alt": "CAD detail of a structural support joined to the assembly", "caption": "Supports and subassemblies — support detail and connection to the frame."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-03-seccion-circular.jpg", "alt": "CAD model of a circular section of the assembly", "caption": "Main structure — CAD model of a circular machine section."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-04-estructura-circular.jpg", "alt": "CAD view of the circular structure in SolidWorks", "caption": "Main structure — CAD development view of the circular assembly."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-05-eje-entre-apoyos.jpg", "alt": "CAD view of the shaft positioned between two supports", "caption": "Mounting supports and subassemblies — shaft arrangement between supports."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-06-apoyos-y-eje.jpg", "alt": "CAD model of the supports and main shaft", "caption": "Shaft and machined components — CAD configuration of the supports and shaft."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-07-despiece-lineal-eje.jpg", "alt": "Linear exploded view of the shaft and its components", "caption": "Shaft and machined components — linear exploded view of the shaft and components."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-08-despiece-conjunto.jpg", "alt": "Exploded view of a cylindrical assembly", "caption": "Mechanical breakdown — exploded view of the cylindrical assembly and components."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-09-detalle-eje-acople.jpg", "alt": "CAD detail of the main shaft and coupling elements", "caption": "Main shaft — detailed view of the shaft and coupling elements."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-10-carcasa-y-soporte.jpg", "alt": "CAD detail of the housing and support components", "caption": "Main structure — housing and support component detail."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-11-geometria-anular.jpg", "alt": "Partial view of the annular geometry in a technical drawing", "caption": "Technical documentation — reference geometry of the annular component."},
-      {"src": "../assets/images/projects/maquina-canos/maquina-canos-12-soporte-chapa.jpg", "alt": "Isometric view of a sheet-metal support", "caption": "Technical documentation — sheet-metal support and mounting geometry."}
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-01-estructura-general.jpg", "alt": "CAD view of the main circular structure and its supports", "caption": "Main structure — overall view of the assembly and its supports."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-03-seccion-circular.jpg", "alt": "CAD model of a circular section of the assembly", "caption": "Main structure — circular section modeled in CAD."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-04-estructura-circular.jpg", "alt": "CAD view of the circular structure in SolidWorks", "caption": "Main structure — CAD development of the circular assembly."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-05-eje-entre-apoyos.jpg", "alt": "CAD view of the shaft positioned between two supports", "caption": "Shaft and supports — main shaft arranged between its supports."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-06-apoyos-y-eje.jpg", "alt": "CAD model of the supports and main shaft", "caption": "Shaft and machined components — CAD configuration of supports and shaft."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-07-despiece-lineal-eje.jpg", "alt": "Linear exploded view of the shaft and its components", "caption": "Machined shaft — linear breakdown of its components."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-09-detalle-eje-acople.jpg", "alt": "CAD detail of the main shaft and coupling elements", "caption": "Main shaft — detail of the shaft and coupling elements."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-08-despiece-conjunto.jpg", "alt": "Exploded view of a cylindrical assembly", "caption": "Mechanical subassembly — exploded view of cylindrical components."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-02-soporte-estructural.jpg", "alt": "CAD detail of a structural support joined to the assembly", "caption": "Mounting supports — structural support and frame connection."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-10-carcasa-y-soporte.jpg", "alt": "CAD detail of the housing and support components", "caption": "Mounting supports — housing and connected support components."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-12-soporte-chapa.jpg", "alt": "Isometric view of a sheet-metal support", "caption": "Mounting supports — sheet-metal support geometry."},
+      {"src": "../assets/images/projects/maquina-canos/maquina-canos-11-geometria-anular.jpg", "alt": "Partial view of the annular geometry in a technical drawing", "caption": "Technical documentation — reference geometry of the annular component."}
     ]
   },
   {
     "id": "DMS-005",
-    "label": "CAD Design & Sheet-Metal Fabrication | SolidWorks & CNC Laser",
+    "label": "Sheet Metal",
     "buttonLabel": "View full project / Gallery",
-    "title": "Watering Tank / Road Heating Equipment — End-to-End Design and Manufacturing",
+    "title": "Watering Tank / Road Thermal Equipment",
     "category": "CAD & Manufacturing",
     "status": "Professional experience",
     "year": "2024–2026",
     "description": "Parametric 3D modeling in SolidWorks, sheet-metal development (rolling and bending), CNC laser-cut nesting, and shop-floor manufacturing follow-up for road thermal watering equipment.",
     "details": [
-      {"heading": "Project Scope", "text": "Complete detail engineering from 3D design through shop-floor follow-up, including breakdown, sheet-metal development and manufacturing drawings."},
-      {"heading": "Sheet-Metal Design Challenge", "text": "Design of the structural fit between the rolled cylindrical body and folded chassis, sizing of the axle and running gear, and rear support for the cylinder and gas/burner circuit."},
-      {"heading": "CNC Optimization (Nesting)", "text": "Preparation of DXF files and laser-cut layouts nesting compatible components on large-format sheets (~4064 × 957 mm) to maximize material utilization."},
+      {"heading": "Detail Engineering", "text": "Design of the structural fit between the rolled cylindrical body and folded chassis, sizing of the axle and running gear, and rear support for the cylinder and gas/burner circuit."},
+      {"heading": "CNC Nesting", "text": "Preparation of DXF files and laser-cut layouts nesting compatible components on large-format sheets (~4064 × 957 mm) to maximize material utilization."},
       {"heading": "Result", "text": "Dimensional fit achieved directly during bending and shop-floor assembly without rework, delivering robust equipment ready for field operation."}
     ],
     "coverImage": {
@@ -171,7 +166,7 @@
     "problem": "Integrate the cylindrical body, folded chassis, running gear and thermal-circuit support into a manufacturable unit.",
     "participation": "Parametric modeling, sheet-metal development, CNC nesting and shop-floor assembly follow-up.",
     "result": "Equipment manufactured with direct dimensional fit during bending and assembly, without rework.",
-    "stack": ["SolidWorks", "Sheet Metal", "CNC Laser", "Rolling", "Bending", "Welding"],
+    "stack": ["Sheet-Metal Fabrication", "SolidWorks", "CNC Laser"],
     "url": null,
     "limitations": "DXF files and CAD/CAM source files are not published.",
     "gallery": [
@@ -194,17 +189,16 @@
   },
   {
     "id": "DMS-006",
-    "label": "After-Sales Service & CNC Manufacturing | SolidWorks & DXF/DWG",
+    "label": "After-Sales",
     "buttonLabel": "View full project / Gallery",
     "title": "After-Sales Engineering, Spare Parts & On-Demand CNC Laser Cutting",
     "category": "CAD & Manufacturing",
     "status": "Professional experience",
-    "description": "Dimensional reverse engineering of spare parts, updated technical drawings, and DXF/DWG file preparation for CNC laser cutting and bending for industrial machinery after-sales service and maintenance.",
+    "description": "Dimensional reverse engineering of spare parts, technical drawing updates, and DXF/DWG file preparation for CNC laser cutting and bending for after-sales service and industrial maintenance.",
     "details": [
-      {"heading": "Project Scope", "text": "Ongoing technical support for the after-sales and production teams within a metalworking plant, addressing spare-part requests, functional improvements to equipment in the field and custom CNC cutting."},
-      {"heading": "Spare-Part Engineering and Survey", "text": "SolidWorks CAD reconstruction of worn parts or components without historical documentation, based on direct physical measurements (dimensional survey), ensuring exact interchangeability on equipment already delivered."},
-      {"heading": "CNC Preparation and Optimization", "text": "Creation of manufacturing drawings, sheet-metal developments and nesting layouts in DXF/DWG files for CNC laser cutting and bending of one-off parts and short runs."},
-      {"heading": "Result", "text": "Reduced response times for maintenance and warranty requests, standardized spare-part documentation and sustained operation of machinery in the field."}
+      {"heading": "Survey and Interchangeability", "text": "Physical survey and SolidWorks CAD reconstruction of worn parts with no historical documentation to ensure exact interchangeability on equipment already delivered to the field."},
+      {"heading": "CNC Preparation", "text": "Creation of manufacturing drawings, sheet-metal developments and rapid nesting layouts in DXF/DWG files for CNC laser cutting and bending of one-off parts, shop-floor urgent jobs and short runs."},
+      {"heading": "Result", "text": "Reduced response times for maintenance and warranty requests while standardizing spare-part documentation."}
     ],
     "coverImage": {
       "src": "../assets/images/projects/postventa/postventa-12-pieza-fabricada-frontal.jpg",
@@ -213,8 +207,8 @@
     "context": "Ongoing technical support for the after-sales and production teams within a metalworking plant.",
     "problem": "Address spare-part requests, functional improvements to field equipment and custom CNC cutting.",
     "participation": "Dimensional survey and SolidWorks CAD reconstruction, drawing updates, sheet-metal development and DXF/DWG preparation for CNC laser cutting and bending.",
-    "result": "Reduced response times for maintenance and warranty requests, standardized spare-part documentation and sustained operation of machinery in the field.",
-    "stack": ["SolidWorks", "DXF/DWG", "CNC Laser Cutting", "Bending", "After-Sales"],
+    "result": "Reduced response times for maintenance and warranty requests while standardizing spare-part documentation.",
+    "stack": ["CAD Survey", "DXF/DWG", "CNC Laser"],
     "url": null,
     "limitations": "DXF/DWG files, technical drawings and CAD/CAM source files are not published.",
     "gallery": [
@@ -235,17 +229,16 @@
   },
   {
     "id": "DMS-007",
-    "label": "Mechanical Design & Roadwork Tooling | SolidWorks & CNC Laser",
+    "label": "Mechanical Design",
     "buttonLabel": "View full project / Gallery",
     "title": "Mechanical Stake Puller — Extraction Tool for Roadwork Formwork",
     "category": "CAD & Manufacturing",
     "status": "Professional experience",
     "description": "Parametric 3D modeling in SolidWorks, technical breakdown and CNC laser-cutting preparation for a lever-operated stake-pulling tool designed to speed up formwork removal on roadwork sites.",
     "details": [
-      {"heading": "Objective and Application", "text": "Complement the metal formwork system for curb-and-gutter and sidewalks by vertically extracting steel stakes embedded in compacted ground without bending them or placing excessive physical strain on the operator."},
-      {"heading": "Mechanical Design (SolidWorks)", "text": "Design of a high-mechanical-advantage lever mechanism comprising a structural-section operating arm, articulated support base, pivot pins and a self-centering gripping jaw."},
-      {"heading": "CNC Preparation and Manufacturing", "text": "Preparation of manufacturing drawings, bill of materials (BOM) and DXF files for CNC laser cutting from heavy-gauge sheet metal, optimizing component fit-up for shop welding."},
-      {"heading": "Result", "text": "A robust, ergonomic tool standardized for serial production, extending the service life of site stakes and reducing dismantling time."}
+      {"heading": "Mechanical Design", "text": "Development of a high-mechanical-advantage lever mechanism comprising a structural-section operating arm, articulated support base, pivot pins and a self-centering jaw to vertically extract steel stakes embedded in compacted ground without bending them."},
+      {"heading": "CNC Documentation", "text": "Preparation of manufacturing drawings, bill of materials (BOM) and DXF files for CNC laser cutting from heavy-gauge sheet metal, optimizing component fit-up for shop welding."},
+      {"heading": "Result", "text": "Standardized ergonomic tool for serial production, extending the service life of site stakes and reducing dismantling time."}
     ],
     "coverImage": {
       "src": "../assets/images/projects/saca-estacas/extractor-02-modelo-conjunto.jpg",
@@ -254,8 +247,8 @@
     "context": "A complementary tool for removing curb-and-gutter and sidewalk formwork on roadwork sites.",
     "problem": "Vertically extract steel stakes from compacted ground without bending them or placing excessive strain on the operator.",
     "participation": "Parametric modeling of the lever, articulated base and gripping jaw; technical breakdown and preparation of CNC laser-cutting documentation.",
-    "result": "A robust, standardized tool for serial production, designed to extend stake service life and reduce dismantling time.",
-    "stack": ["SolidWorks", "Mechanical Design", "BOM", "DXF", "CNC Laser Cutting", "Welding"],
+    "result": "An ergonomic tool standardized for serial production, extending stake service life and reducing dismantling time.",
+    "stack": ["Roadwork Tooling", "SolidWorks", "CNC Laser"],
     "url": null,
     "limitations": "DXF files, manufacturing drawings and CAD/CAM source files are not published.",
     "gallery": [
