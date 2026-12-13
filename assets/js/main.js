@@ -46,7 +46,7 @@
     const filterButtons = [...document.querySelectorAll("[data-project-filter]")];
     let activeFilter = "all";
 
-    fetch(projectFile)
+    fetch(projectFile, { cache: "no-cache" })
       .then(response => {
         if (!response.ok) throw new Error(`Could not load ${projectFile}`);
         return response.json();
