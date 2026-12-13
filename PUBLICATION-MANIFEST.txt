@@ -11,6 +11,13 @@ INCLUIDOS
 - assets/images/projects/cad-industrial/rvm-conjunto-3-public.png: muestra anonimizada de conjunto restaurado.
 - assets/images/projects/cad-industrial/90-bolsillos-36-escuadras-public.png: geometría anonimizada previamente revisada.
 - assets/images/projects/cad-industrial/90-bolsillos-36-escuadras-public.pdf: versión pública rasterizada sin texto ni metadatos.
+- assets/images/projects/mesa-vibratoria/*.jpg: 14 versiones optimizadas, reorientadas y sin metadatos EXIF de imágenes aportadas para el proyecto; las capturas se recortaron para centrar el contenido CAD.
+- assets/images/projects/matriz-maestra/*.jpg: 5 versiones optimizadas, reorientadas y sin metadatos EXIF; las capturas se recortaron para excluir identificadores de equipo.
+- assets/images/projects/moldes-modulares/*.jpg: 13 versiones optimizadas, reorientadas y sin metadatos EXIF; las capturas se recortaron para centrar los modelos, componentes y trayectorias CNC.
+- assets/images/projects/maquina-canos/*.jpg: 12 versiones optimizadas, reorientadas y sin metadatos EXIF; las capturas se recortaron para centrar modelos CAD y excluir datos incidentales.
+- assets/images/projects/batea-regadora/*.jpg: 15 versiones optimizadas, reorientadas y sin metadatos EXIF; las capturas CAD y nesting se recortaron y las lecturas incidentales se excluyeron.
+- assets/images/projects/postventa/*.jpg: 13 versiones optimizadas, reorientadas y sin metadatos EXIF; las capturas CAD se recortaron para excluir cotas y datos incidentales.
+- assets/images/projects/saca-estacas/*.jpg: 5 versiones optimizadas, reorientadas y sin metadatos EXIF; las capturas CAD se recortaron para excluir cotas y datos incidentales.
 - data/projects-es.json y data/projects-en.json: datos sanitizados de los proyectos públicos.
 - README.md: descripción técnica del proyecto.
 - .gitignore y _config.yml: protección y configuración de publicación.
@@ -22,6 +29,7 @@ EXCLUIDOS
 - assets/images/projects/abrams-cone/: planos retirados del portfolio.
 - Galería original de CAD Industrial: planos no aprobados y archivos internos.
 - Galerías Outland: no se incluyeron PDF o imágenes sin una versión pública anonimizada revisada.
+- Imágenes originales IMG_* de los proyectos Mesa vibratoria, Matriz Maestra, Matrices, Maquina-caños, Batea-regadora, Post-venta y Saca-estacas: permanecen fuera de portfolio-public; solo se incluyen versiones derivadas sin metadatos.
 - Archivos originales fuera de portfolio-public.
 
 VALIDACIONES

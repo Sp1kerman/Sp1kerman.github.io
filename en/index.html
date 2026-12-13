@@ -33,23 +33,34 @@
     <p class="hero-name">Dylan Mauricio Spikerman</p>
     <h1>Design systems.<br><span class="accent">Build solutions.</span></h1>
     <div class="hero-subtitle">SYSTEMS · ENGINEERING · TECHNOLOGY</div>
-    <p class="hero-copy">IT Technician and Systems student combining technical support, CAD design, CNC and data management to improve industrial processes and turn technical information into practical solutions.</p>
+    <p class="hero-copy">IT Technician and Systems student with experience in technical-office work, SolidWorks CAD design and documentation, CNC manufacturing preparation, and process and data automation.</p>
     <div class="hero-meta"><span>TEMPERLEY · ARGENTINA</span><span>SYSTEMS + ENGINEERING</span><span>CONTINUOUS DEVELOPMENT</span></div>
     <div class="actions"><a class="btn btn-primary" href="#projects">Explore projects ↗</a></div>
   </div>
   <div class="hero-art"><img src="../assets/images/engineering-grid.svg" alt="Conceptual technical geometry on an engineering grid"><div class="art-label"><strong>FIG. 01 / DMS</strong>TECHNICAL MINDSET<br>BUILD · TEST · IMPROVE</div></div>
 </div></section>
 <section class="section" id="projects"><div class="container">
-  <div class="section-head"><div><div class="section-index">01 / SELECTED PROJECTS</div><h2 class="section-title">Projects</h2></div><p class="section-note">A selection of developments, documentation and technical solutions.</p></div>
-  <div class="project-grid" data-project-grid aria-live="polite"></div>
+  <div class="section-head"><div><div class="section-index">01 / SELECTED PROJECTS</div><h2 class="section-title">Projects</h2></div><p class="section-note">Technical office, CAD, CNC manufacturing and process automation.</p></div>
+  <div class="project-filters" role="group" aria-label="Filter projects">
+    <button class="project-filter is-active" type="button" data-project-filter="all" aria-pressed="true">All</button>
+    <button class="project-filter" type="button" data-project-filter="CAD & Manufacturing" aria-pressed="false">CAD &amp; Manufacturing</button>
+    <button class="project-filter" type="button" data-project-filter="Software & Data" aria-pressed="false">Software &amp; Data</button>
+  </div>
+  <div class="project-grid" id="project-grid" data-project-grid aria-live="polite"></div>
 </div></section>
 <section class="section" id="about"><div class="container">
   <div class="section-head"><div><div class="section-index">02 / CAPABILITIES</div><h2 class="section-title">AREAS OF PRACTICE</h2></div><p class="section-note">Disciplines and tools that connect my experience.</p></div>
-  <div class="capability-grid"><article class="capability"><span class="num">01 / CAPABILITY</span><h3>Systems & IT</h3><p>Technical support, Windows, networking and troubleshooting.</p></article><article class="capability"><span class="num">02 / CAPABILITY</span><h3>CAD & design</h3><p>3D modeling, technical drawings and documentation.</p></article><article class="capability"><span class="num">03 / CAPABILITY</span><h3>Data & automation</h3><p>Python, SQL and task optimization.</p></article><article class="capability"><span class="num">04 / CAPABILITY</span><h3>Manufacturing</h3><p>Industrial processes, CNC and document control.</p></article></div>
+  <div class="capability-grid"><article class="capability"><span class="num">01 / CAPABILITY</span><h3>Technical Office</h3><p>Documentation, bills of materials and manufacturing support.</p></article><article class="capability"><span class="num">02 / CAPABILITY</span><h3>CAD &amp; SolidWorks</h3><p>3D modeling, reverse engineering and technical drawings.</p></article><article class="capability"><span class="num">03 / CAPABILITY</span><h3>CNC Manufacturing</h3><p>Cut preparation, nesting and process documentation.</p></article><article class="capability"><span class="num">04 / CAPABILITY</span><h3>Data &amp; Automation</h3><p>Python, SQL and production task improvement.</p></article></div>
 </div></section>
 <section class="section" id="experience"><div class="container">
-  <div class="section-head"><div><div class="section-index">03 / CAREER LOG</div><h2 class="section-title">TIMELINE</h2></div><p class="section-note">UNLa · IT Technician · Parametric Design UTN 2025 · AI and Machine Learning IBM/Talento Tech 2026.</p></div>
-  <div class="timeline"><article class="timeline-item"><time>2026 — PRESENT</time><h3>BSc in Information Systems</h3><p>Universidad Nacional de Lanús · In progress</p></article><article class="timeline-item"><time>2024 — 2026</time><h3>Design Technical & Operations Support</h3><p>Indhor S.A. · CAD, nesting, CNC, data and IT support</p></article><article class="timeline-item"><time>JUN–NOV 2026</time><h3>Cashier & Stock Logistics</h3><p>Supermercado Día · POS, inventory, replenishment and goods receiving</p></article><article class="timeline-item"><time>2022 — 2023</time><h3>Production & Mold Operator</h3><p>Ceramic Mug Factory · Mold preparation and raw-material control</p></article></div>
+  <div class="section-head"><div><div class="section-index">03 / CAREER LOG</div><h2 class="section-title">EXPERIENCE &amp; EDUCATION</h2></div><p class="section-note">Professional experience and technical education focused on design, manufacturing and process improvement.</p></div>
+  <div class="timeline">
+    <article class="timeline-item"><time>2024 — 2026</time><h3>Design Technician &amp; Operations Support</h3><p>Indhor S.A. · Technical office, SolidWorks, CNC, data and IT support</p></article>
+    <article class="timeline-item"><time>2026 — PRESENT</time><h3>BSc in Information Systems</h3><p>Universidad Nacional de Lanús (UNLa) · In progress</p></article>
+    <article class="timeline-item"><time>2025</time><h3>Parametric Design</h3><p>National Technological University (UTN)</p></article>
+    <article class="timeline-item"><time>TECHNICAL EDUCATION</time><h3>IT Technician</h3><p>EEST N°3</p></article>
+    <article class="timeline-item"><time>2026</time><h3>AI &amp; Machine Learning</h3><p>IBM &amp; Talento Tech</p></article>
+  </div>
 </div></section>
 <section class="section" id="education"><div class="container"><div class="cta-panel">
   <div><div class="section-index">04 / NEXT STEP</div><h2>Let's talk about a project.</h2><p>I am open to professional opportunities and technical collaborations.</p></div>
@@ -68,6 +79,7 @@
       <div class="section-index" data-dialog-category></div>
       <h2 id="project-dialog-title" data-dialog-title></h2>
       <p class="dialog-description" data-dialog-description></p>
+      <div class="dialog-details" data-dialog-details hidden></div>
       <dl class="project-facts">
         <div><dt>Context</dt><dd data-dialog-context></dd></div>
         <div><dt>Need</dt><dd data-dialog-problem></dd></div>

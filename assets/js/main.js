@@ -1,4 +1,6 @@
 (() => {
+  let lightboxReturnFocus = null;
+  let lightboxNavigation = null;
   const menuButton = document.querySelector("[data-menu-toggle]");
   const nav = document.querySelector("[data-nav]");
 
@@ -41,6 +43,8 @@
   if (projectGrid) {
     const language = document.documentElement.lang === "en" ? "en" : "es";
     const projectFile = `../data/projects-${language}.json`;
+    const filterButtons = [...document.querySelectorAll("[data-project-filter]")];
+    let activeFilter = "all";
 
     fetch(projectFile)
       .then(response => {
@@ -48,13 +52,14 @@
         return response.json();
       })
       .then(projects => {
-        projectGrid.replaceChildren(...projects.map((project, index) => {
+        projectGrid.replaceChildren(...projects.map(project => {
           const card = document.createElement("article");
           card.className = "project-card";
+          card.dataset.category = project.category;
 
           const visual = document.createElement("div");
           visual.className = "project-visual";
-          const firstImage = project.gallery && project.gallery.find(item => !item.pdf);
+          const firstImage = project.coverImage || (project.gallery && project.gallery.find(item => !item.pdf));
           if (firstImage) {
             const image = document.createElement("img");
             image.src = firstImage.src;
@@ -71,7 +76,7 @@
           body.className = "project-body";
           const top = document.createElement("div");
           top.className = "project-top";
-          top.innerHTML = `<span class="project-id">${project.id}</span><span class="status">${project.category}</span>`;
+          top.innerHTML = `<span class="project-id">${project.id}</span><span class="status">${project.label || project.category}</span>`;
           const title = document.createElement("h3");
           title.textContent = project.title;
           const description = document.createElement("p");
@@ -87,7 +92,7 @@
           const details = document.createElement("button");
           details.type = "button";
           details.className = "text-link project-details";
-          details.textContent = language === "es" ? "Ver caso completo ↗" : "View case study ↗";
+          details.textContent = project.buttonLabel || (language === "es" ? "Ver caso completo ↗" : "View case study ↗");
           details.dataset.projectId = project.id;
           body.append(top, title, description, tags, details);
 
@@ -98,6 +103,19 @@
           button.addEventListener("click", () => {
             const project = projects.find(item => item.id === button.dataset.projectId);
             openProject(project, language);
+          });
+        });
+        filterButtons.forEach(button => {
+          button.addEventListener("click", () => {
+            activeFilter = button.dataset.projectFilter;
+            filterButtons.forEach(filterButton => {
+              const isActive = filterButton === button;
+              filterButton.classList.toggle("is-active", isActive);
+              filterButton.setAttribute("aria-pressed", String(isActive));
+            });
+            projectGrid.querySelectorAll(".project-card").forEach(card => {
+              card.hidden = activeFilter !== "all" && card.dataset.category !== activeFilter;
+            });
           });
         });
       })
@@ -113,7 +131,7 @@
     const dialog = document.querySelector("[data-project-dialog]");
     if (!dialog || !project) return;
 
-    dialog.querySelector("[data-dialog-category]").textContent = project.category;
+    dialog.querySelector("[data-dialog-category]").textContent = project.label || project.category;
     dialog.querySelector("[data-dialog-title]").textContent = project.title;
     dialog.querySelector("[data-dialog-description]").textContent = project.description;
     dialog.querySelector("[data-dialog-context]").textContent = project.context || "";
@@ -121,7 +139,30 @@
     dialog.querySelector("[data-dialog-participation]").textContent = project.participation || "";
     dialog.querySelector("[data-dialog-result]").textContent = project.result || "";
     dialog.querySelector("[data-dialog-status]").textContent = project.status || "";
-    dialog.querySelector("[data-dialog-limitations]").textContent = project.limitations || "";
+    const limitations = dialog.querySelector("[data-dialog-limitations]");
+    limitations.textContent = project.limitations || "";
+    limitations.hidden = !project.limitations;
+
+    const details = dialog.querySelector("[data-dialog-details]");
+    const facts = dialog.querySelector(".project-facts");
+    details.replaceChildren();
+    if (project.details && project.details.length) {
+      project.details.forEach(detail => {
+        const section = document.createElement("section");
+        section.className = "dialog-detail";
+        const heading = document.createElement("h3");
+        heading.textContent = detail.heading;
+        const text = document.createElement("p");
+        text.textContent = detail.text;
+        section.append(heading, text);
+        details.appendChild(section);
+      });
+      details.hidden = false;
+      facts.hidden = true;
+    } else {
+      details.hidden = true;
+      facts.hidden = false;
+    }
 
     const tools = dialog.querySelector("[data-dialog-tools]");
     tools.replaceChildren();
@@ -134,7 +175,10 @@
 
     const gallery = dialog.querySelector("[data-dialog-gallery]");
     gallery.replaceChildren();
-    (project.gallery || []).forEach(item => {
+    const galleryItems = project.gallery || [];
+    const lightboxItems = galleryItems.filter(item =>
+      !item.pdf && !item.download && !/\.(dxf|dwg|ncx|nc)$/i.test(item.src));
+    galleryItems.forEach(item => {
       const restrictedSource = /\.(dxf|dwg|ncx|nc)$/i.test(item.src);
       if (restrictedSource || item.download && /\.(dxf|dwg|ncx|nc)$/i.test(item.src)) {
         const notice = document.createElement("p");
@@ -183,7 +227,7 @@
         image.alt = item.alt;
         image.loading = "lazy";
         button.appendChild(image);
-        button.addEventListener("click", () => openLightbox(item));
+        button.addEventListener("click", () => openLightbox(lightboxItems, lightboxItems.indexOf(item)));
         figure.appendChild(button);
       }
 
@@ -201,19 +245,22 @@
       link.hidden = true;
     }
 
-    if (typeof dialog.showModal === "function") dialog.showModal();
+    if (typeof dialog.showModal === "function") {
+      dialog.showModal();
+    } else {
+      dialog.setAttribute("open", "");
+    }
   }
 
-  function openLightbox(item) {
+  function openLightbox(items, startIndex) {
     const existing = document.querySelector("[data-lightbox]");
-    if (existing) existing.remove();
+    if (existing) closeLightbox(existing);
+    lightboxReturnFocus = document.activeElement;
+    let currentIndex = startIndex;
 
-    const lightbox = document.createElement("div");
+    const lightbox = document.createElement("dialog");
     lightbox.className = "lightbox";
     lightbox.dataset.lightbox = "";
-    lightbox.setAttribute("role", "dialog");
-    lightbox.setAttribute("aria-modal", "true");
-    lightbox.setAttribute("aria-label", item.alt);
 
     const close = document.createElement("button");
     close.type = "button";
@@ -221,32 +268,91 @@
     close.textContent = "×";
     close.setAttribute("aria-label", document.documentElement.lang === "es" ? "Cerrar imagen" : "Close image");
 
-    const image = document.createElement("img");
-    image.src = item.src;
-    image.alt = item.alt;
+    const previous = document.createElement("button");
+    previous.type = "button";
+    previous.className = "lightbox-nav lightbox-prev";
+    previous.textContent = "‹";
+    previous.setAttribute("aria-label", document.documentElement.lang === "es" ? "Imagen anterior" : "Previous image");
 
-    close.addEventListener("click", () => lightbox.remove());
+    const image = document.createElement("img");
+    image.className = "lightbox-image";
+
+    const next = document.createElement("button");
+    next.type = "button";
+    next.className = "lightbox-nav lightbox-next";
+    next.textContent = "›";
+    next.setAttribute("aria-label", document.documentElement.lang === "es" ? "Imagen siguiente" : "Next image");
+
+    const caption = document.createElement("p");
+    caption.className = "lightbox-caption";
+
+    const counter = document.createElement("span");
+    counter.className = "lightbox-counter";
+
+    const renderImage = () => {
+      const item = items[currentIndex];
+      image.src = item.src;
+      image.alt = item.alt;
+      lightbox.setAttribute("aria-label", item.alt);
+      caption.textContent = item.caption || "";
+      counter.textContent = `${currentIndex + 1} / ${items.length}`;
+      previous.hidden = items.length < 2;
+      next.hidden = items.length < 2;
+    };
+
+    const navigate = direction => {
+      currentIndex = (currentIndex + direction + items.length) % items.length;
+      renderImage();
+    };
+
+    close.addEventListener("click", () => closeLightbox(lightbox));
+    previous.addEventListener("click", () => navigate(-1));
+    next.addEventListener("click", () => navigate(1));
     lightbox.addEventListener("click", event => {
-      if (event.target === lightbox) lightbox.remove();
+      if (event.target === lightbox) closeLightbox(lightbox);
     });
-    lightbox.append(close, image);
+    lightbox.append(close, previous, image, next, caption, counter);
     document.body.appendChild(lightbox);
+    renderImage();
+    lightboxNavigation = navigate;
+    if (typeof lightbox.showModal === "function") lightbox.showModal();
+    else lightbox.setAttribute("open", "");
     close.focus();
+  }
+
+  function closeLightbox(lightbox) {
+    if (typeof lightbox.close === "function" && lightbox.open) lightbox.close();
+    lightbox.remove();
+    if (lightboxReturnFocus instanceof HTMLElement) lightboxReturnFocus.focus();
+    lightboxReturnFocus = null;
+    lightboxNavigation = null;
   }
 
   const dialog = document.querySelector("[data-project-dialog]");
   const closeDialog = document.querySelector("[data-dialog-close]");
   if (dialog && closeDialog) {
-    closeDialog.addEventListener("click", () => dialog.close());
+    closeDialog.addEventListener("click", () => {
+      if (typeof dialog.close === "function") dialog.close();
+      else dialog.removeAttribute("open");
+    });
     dialog.addEventListener("click", event => {
-      if (event.target === dialog) dialog.close();
+      if (event.target === dialog) {
+        if (typeof dialog.close === "function") dialog.close();
+        else dialog.removeAttribute("open");
+      }
     });
   }
 
   document.addEventListener("keydown", event => {
-    if (event.key === "Escape") {
-      const lightbox = document.querySelector("[data-lightbox]");
-      if (lightbox) lightbox.remove();
+    const lightbox = document.querySelector("[data-lightbox]");
+    if (event.key === "Escape" && lightbox) {
+      closeLightbox(lightbox);
+    } else if (lightbox && lightboxNavigation && event.key === "ArrowLeft") {
+      event.preventDefault();
+      lightboxNavigation(-1);
+    } else if (lightbox && lightboxNavigation && event.key === "ArrowRight") {
+      event.preventDefault();
+      lightboxNavigation(1);
     }
   });
 })();
